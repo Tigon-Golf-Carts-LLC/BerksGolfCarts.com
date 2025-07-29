@@ -131,7 +131,7 @@ Logo: Berks County Golf Carts logo (Berks County Golf Carts (3)_1753284044185.pn
 
 ## Recent Changes (January 24, 2025)
 
-### Mobile Responsiveness & Thank You Page Updates (January 24, 2025)
+### Google Tag Manager Installation & Mobile Responsiveness Updates (January 24, 2025)
 - ✅ **Mobile Homepage Optimization**: Fixed "About Berks County Golf Carts" section mobile sizing
   - Responsive text sizing: 2xl mobile, 3xl tablet, 4xl desktop for headings
   - Optimized spacing and layout for mobile devices
@@ -158,6 +158,11 @@ Logo: Berks County Golf Carts logo (Berks County Golf Carts (3)_1753284044185.pn
   - Form validates and processes data correctly
   - Successful redirect to /thank-you page after submission
   - Backend logging contact information for business follow-up
+- ✅ **Google Tag Manager Installation**: Implemented GTM tracking (GTM-W9NQK2LG)
+  - Added GTM script to <head> section of index.html for optimal loading
+  - Added noscript fallback iframe after <body> tag for browsers with JavaScript disabled
+  - GTM container ID: GTM-W9NQK2LG properly configured
+  - Analytics tracking now active across all website pages
 
 ## Recent Changes (January 23, 2025)
 
