@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/"
+                       xmlns:moz="http://www.mozilla.org/2006/browser/search/">
+  <ShortName>Berks County Golf Carts</ShortName>
+  <Description>Search golf carts, parts, and services at Berks County Golf Carts</Description>
+  <InputEncoding>UTF-8</InputEncoding>
+  <Image width="16" height="16" type="image/x-icon">https://berksgolfcarts.com/attached_assets/berks%20county%20golf%20carts%20(1)_1753301074190.png</Image>
+  <Image width="64" height="64" type="image/png">https://berksgolfcarts.com/attached_assets/berks%20county%20golf%20carts%20(1)_1753301074190.png</Image>
+  <Url type="text/html" method="get" template="https://berksgolfcarts.com/search?q={searchTerms}"/>
+  <Url type="application/x-suggestions+json" method="get" template="https://berksgolfcarts.com/api/search/suggestions?q={searchTerms}"/>
+  <moz:SearchForm>https://berksgolfcarts.com/search</moz:SearchForm>
+  <Query role="example" searchTerms="evolution golf cart"/>
+  <Developer>Berks County Golf Carts Web Team</Developer>
+  <Contact>info@berksgolfcarts.com</Contact>
+  <Tags>golf carts electric vehicles berks county pennsylvania evolution denago</Tags>
+  <LongName>Berks County Golf Carts - Electric Vehicle Search</LongName>
+  <SyndicationRight>open</SyndicationRight>
+  <AdultContent>false</AdultContent>
+  <Language>en-us</Language>
+  <OutputEncoding>UTF-8</OutputEncoding>
+</OpenSearchDescription>

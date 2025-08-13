@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<browserconfig>
+  <msapplication>
+    <tile>
+      <square70x70logo src="/attached_assets/berks county golf carts (1)_1753301074190.png"/>
+      <square150x150logo src="/attached_assets/berks county golf carts (1)_1753301074190.png"/>
+      <wide310x150logo src="/attached_assets/berks county golf carts (1)_1753301074190.png"/>
+      <square310x310logo src="/attached_assets/berks county golf carts (1)_1753301074190.png"/>
+      <TileColor>#0e2e55</TileColor>
+    </tile>
+    <badge>
+      <polling-uri src="/api/notifications/badge"/>
+      <frequency>30</frequency>
+    </badge>
+    <notification>
+      <polling-uri src="/api/notifications/toast"/>
+      <polling-uri2 src="/api/notifications/toast2"/>
+      <frequency>30</frequency>
+      <cycle>1</cycle>
+    </notification>
+    <task>
+      <name>Inventory Check</name>
+      <uri>/inventory</uri>
+    </task>
+    <task>
+      <name>Schedule Service</name>
+      <uri>/services</uri>
+    </task>
+    <task>
+      <name>Contact Us</name>
+      <uri>/contact</uri>
+    </task>
+    <navbutton-color>#0e2e55</navbutton-color>
+    <tooltip>Berks County Golf Carts - Premium Electric Golf Cart Dealership</tooltip>
+  </msapplication>
+</browserconfig>

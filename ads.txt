@@ -1,0 +1,41 @@
+# Authorized Digital Sellers - Berks County Golf Carts
+# IAB Tech Lab ads.txt Specification v1.0.3
+
+# This file indicates the companies authorized to sell advertising on this website
+# Format: domain, publisher_account_id, relationship_type, certification_authority_id
+
+# Google AdSense and Ad Manager
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+
+# This website currently does not participate in programmatic advertising
+# Future advertising partnerships will be documented here
+
+# Direct Sales Only
+# All advertising opportunities are managed directly by:
+# Berks County Golf Carts
+# Email: advertising@berksgolfcarts.com  
+# Phone: 1-844-844-6638
+
+# Local Business Partnerships
+# We welcome local business partnerships and cross-promotional opportunities
+# Contact: partnerships@berksgolfcarts.com
+
+# Industry Advertising
+# Automotive and golf cart industry advertising inquiries welcome
+# Contact: marketing@berksgolfcarts.com
+
+# Social Media Advertising
+# Social media advertising managed directly by business
+# Platforms: Facebook, Instagram, LinkedIn, Google Ads
+
+# Affiliate Marketing
+# Currently not participating in affiliate marketing programs
+# Future affiliate partnerships will be documented here
+
+# Contact Information
+# For advertising inquiries: advertising@berksgolfcarts.com
+# For partnership opportunities: partnerships@berksgolfcarts.com
+# General business: info@berksgolfcarts.com
+
+# Last Updated: January 24, 2025
+# Review Schedule: Quarterly updates as needed

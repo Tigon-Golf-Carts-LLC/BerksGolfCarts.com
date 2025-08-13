@@ -1,0 +1,65 @@
+# Security Contact Information - Berks County Golf Carts
+# RFC 9116 Security.txt Implementation
+
+Contact: mailto:security@berksgolfcarts.com
+Contact: tel:+1-844-844-6638
+Expires: 2025-12-31T23:59:59.000Z
+Preferred-Languages: en
+Canonical: https://berksgolfcarts.com/.well-known/security.txt
+
+# Security Reporting Guidelines
+We take the security of our website and customer data seriously. If you discover a security vulnerability, please report it to us as soon as possible.
+
+# Responsible Disclosure Process
+1. Report security issues to security@berksgolfcarts.com
+2. Provide detailed information about the vulnerability
+3. Allow reasonable time for us to address the issue
+4. Do not publicly disclose until we have had time to fix the problem
+5. We will acknowledge receipt within 24 hours
+6. We will provide status updates every 48 hours during investigation
+
+# Scope of Security Testing
+Authorized testing includes:
+- Website security assessments
+- API endpoint testing
+- Input validation testing  
+- Authentication system testing
+- SSL/TLS configuration testing
+
+# Out of Scope
+Please do not test:
+- Physical security of business locations
+- Social engineering attacks on employees
+- DoS/DDoS attacks
+- Brute force attacks
+- Spam or phishing attempts
+
+# Security Measures Implemented
+- HTTPS encryption for all connections
+- Input validation and sanitization
+- CORS security policies
+- Rate limiting on API endpoints
+- Regular security audits and updates
+- Employee security training
+
+# Bug Bounty Information
+While we don't currently offer a formal bug bounty program, we appreciate responsible disclosure and will acknowledge researchers who help us improve our security.
+
+# Security Contact Backup
+Secondary contact: info@berksgolfcarts.com
+Emergency contact: 1-844-844-6638 (business hours)
+
+# Policy Updates
+This security policy is reviewed quarterly and updated as needed.
+Last updated: January 24, 2025
+Next review: April 24, 2025
+
+# Encryption
+Our primary encryption method is TLS 1.2+ for all web communications.
+For secure email communication, please use our business email with standard email encryption.
+
+# Acknowledgments
+We thank the security research community for helping us maintain a secure environment for our customers and partners.
+
+# Legal Disclaimer  
+This security policy is provided in good faith to encourage responsible disclosure. It does not create any legal obligations or rights beyond those established by applicable law.

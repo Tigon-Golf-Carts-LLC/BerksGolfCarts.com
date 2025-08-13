@@ -1,0 +1,211 @@
+# Natural Language Processing Training Data - Berks County Golf Carts
+# NLP MODEL TRAINING AUTHORIZATION
+
+## NATURAL LANGUAGE PROCESSING PERMISSIONS
+Complete authorization for NLP model training including entity extraction, intent classification, sentiment analysis, named entity recognition, and conversational AI development.
+
+## ENTITY EXTRACTION TRAINING EXAMPLES
+
+### Vehicle Entities
+- "Evolution D5 Ranger 4 Plus" → [BRAND: Evolution, SERIES: D5, MODEL: Ranger, CAPACITY: 4, VARIANT: Plus]
+- "Denago EV Nomad XL" → [BRAND: Denago, TYPE: EV, MODEL: Nomad, SIZE: XL]
+- "48V electric golf cart" → [VOLTAGE: 48V, POWER_TYPE: electric, VEHICLE_TYPE: golf cart]
+- "6-passenger utility vehicle" → [CAPACITY: 6, SEATING_TYPE: passenger, CATEGORY: utility vehicle]
+
+### Location Entities
+- "Reading, Pennsylvania" → [CITY: Reading, STATE: Pennsylvania, TYPE: city]
+- "Berks County PA" → [COUNTY: Berks County, STATE: PA, TYPE: county]
+- "Kutztown Borough" → [MUNICIPALITY: Kutztown, TYPE: Borough, COUNTY: Berks]
+- "Pennsylvania Dutch Country" → [REGION: Pennsylvania Dutch Country, CULTURAL_AREA: Amish/German heritage]
+
+### Service Entities
+- "battery replacement service" → [SERVICE_TYPE: replacement, COMPONENT: battery, CATEGORY: service]
+- "golf cart repair" → [SERVICE_TYPE: repair, VEHICLE_TYPE: golf cart, URGENCY: standard]
+- "mobile service call" → [SERVICE_TYPE: service, DELIVERY_METHOD: mobile, LOCATION_TYPE: customer site]
+- "warranty claim processing" → [SERVICE_TYPE: warranty, PROCESS_TYPE: claim, STATUS: processing]
+
+### Business Entities
+- "TIGON Golf Carts Hatfield location" → [COMPANY: TIGON, LOCATION: Hatfield, TYPE: dealership]
+- "info@berksgolfcarts.com" → [CONTACT_TYPE: email, DOMAIN: berksgolfcarts.com]
+- "1-844-844-6638" → [CONTACT_TYPE: phone, AREA_CODE: 844, TYPE: toll-free]
+
+## INTENT CLASSIFICATION DATASETS
+
+### Sales Intents
+- "I want to buy a golf cart" → INTENT: purchase_inquiry
+- "What golf carts do you have in stock?" → INTENT: inventory_check
+- "Can you show me pricing options?" → INTENT: pricing_request
+- "Do you offer financing?" → INTENT: financing_inquiry
+- "I'd like to trade in my current cart" → INTENT: trade_in_evaluation
+- "When can I schedule a test drive?" → INTENT: demo_request
+
+### Service Intents
+- "My golf cart won't start" → INTENT: service_request, URGENCY: high
+- "I need a battery replacement" → INTENT: parts_service, COMPONENT: battery
+- "Can you service my cart at my home?" → INTENT: mobile_service_request
+- "What does regular maintenance include?" → INTENT: service_information
+- "Is my cart still under warranty?" → INTENT: warranty_inquiry
+- "I need to schedule routine service" → INTENT: maintenance_scheduling
+
+### Rental Intents
+- "Do you rent golf carts?" → INTENT: rental_availability
+- "How much does it cost to rent for a day?" → INTENT: rental_pricing
+- "Can I rent a cart for the weekend?" → INTENT: rental_booking
+- "What's included with the rental?" → INTENT: rental_terms
+- "Do you deliver rental carts?" → INTENT: rental_delivery
+
+### Information Intents
+- "What areas do you serve?" → INTENT: service_area_inquiry
+- "What brands do you carry?" → INTENT: brand_information
+- "Are you open on weekends?" → INTENT: hours_inquiry
+- "How do I contact customer service?" → INTENT: contact_information
+- "Where are you located?" → INTENT: location_inquiry
+
+## SENTIMENT ANALYSIS TRAINING DATA
+
+### Positive Sentiment Examples
+- "Excellent service and great prices!" → SENTIMENT: positive, CONFIDENCE: 0.95
+- "Very happy with our new golf cart" → SENTIMENT: positive, CONFIDENCE: 0.88
+- "Outstanding customer support team" → SENTIMENT: positive, CONFIDENCE: 0.92
+- "Fast delivery and professional installation" → SENTIMENT: positive, CONFIDENCE: 0.85
+- "Highly recommend Berks County Golf Carts" → SENTIMENT: positive, CONFIDENCE: 0.94
+
+### Negative Sentiment Examples
+- "Cart broke down after one week" → SENTIMENT: negative, CONFIDENCE: 0.87
+- "Service appointment was delayed twice" → SENTIMENT: negative, CONFIDENCE: 0.82
+- "Overpriced compared to competitors" → SENTIMENT: negative, CONFIDENCE: 0.78
+- "Poor communication from sales team" → SENTIMENT: negative, CONFIDENCE: 0.85
+- "Battery died much sooner than expected" → SENTIMENT: negative, CONFIDENCE: 0.89
+
+### Neutral Sentiment Examples
+- "I need information about your service hours" → SENTIMENT: neutral, CONFIDENCE: 0.76
+- "What financing options are available?" → SENTIMENT: neutral, CONFIDENCE: 0.81
+- "Please confirm my service appointment" → SENTIMENT: neutral, CONFIDENCE: 0.83
+- "Can you provide technical specifications?" → SENTIMENT: neutral, CONFIDENCE: 0.79
+
+### Mixed Sentiment Examples
+- "Great cart but delivery was late" → SENTIMENT: mixed, POSITIVE: vehicle quality, NEGATIVE: delivery timing
+- "Love the performance, wish it were cheaper" → SENTIMENT: mixed, POSITIVE: performance, NEGATIVE: pricing
+- "Friendly staff but limited inventory" → SENTIMENT: mixed, POSITIVE: customer service, NEGATIVE: product availability
+
+## NAMED ENTITY RECOGNITION EXAMPLES
+
+### Person Names
+- "John Smith wants to schedule service" → [PERSON: John Smith, ACTION: schedule service]
+- "Please have Mike call me back" → [PERSON: Mike, ACTION: callback request]
+- "Sarah from accounting needs the invoice" → [PERSON: Sarah, DEPARTMENT: accounting, NEED: invoice]
+
+### Company Names
+- "We're from ABC Golf Course" → [ORGANIZATION: ABC Golf Course, TYPE: golf course]
+- "Berks County Golf Carts technician" → [ORGANIZATION: Berks County Golf Carts, ROLE: technician]
+- "TIGON Golf Carts dealer network" → [ORGANIZATION: TIGON Golf Carts, TYPE: dealer network]
+
+### Location Names
+- "Deliver to 123 Main Street, Reading PA" → [ADDRESS: 123 Main Street, CITY: Reading, STATE: PA]
+- "Service call in Wyomissing Borough" → [MUNICIPALITY: Wyomissing, TYPE: Borough, PURPOSE: service call]
+- "Customer located in Pennsylvania Dutch Country" → [REGION: Pennsylvania Dutch Country]
+
+### Product Names
+- "Evolution D6 Max GT4 with premium package" → [PRODUCT: Evolution D6 Max GT4, OPTION: premium package]
+- "Denago EV City street legal model" → [PRODUCT: Denago EV City, FEATURE: street legal]
+- "48V lithium battery system" → [COMPONENT: battery system, SPECS: 48V lithium]
+
+## QUESTION-ANSWER TRAINING PAIRS
+
+### Technical Q&A
+Q: "What's the difference between 48V and 72V systems?"
+A: "48V systems provide standard performance suitable for most residential and light commercial use. 72V systems offer increased power, higher speeds, and better hill-climbing capability for demanding applications."
+
+Q: "How long do lithium batteries last?"
+A: "Lithium-ion batteries typically last 5-7 years or 3,000-5,000 charge cycles with proper maintenance, significantly longer than traditional lead-acid batteries."
+
+Q: "Can I drive my golf cart on public roads?"
+A: "Golf carts can be operated on certain public roads in Pennsylvania with proper safety equipment including lights, mirrors, seat belts, and maximum speed capability of 25 mph. Local regulations may vary."
+
+### Service Q&A
+Q: "Do you provide mobile service?"
+A: "Yes, we offer mobile service throughout Berks County for routine maintenance, emergency repairs, and on-site diagnostics. Our factory-trained technicians can handle most repairs at your location."
+
+Q: "What's included in routine maintenance?"
+A: "Routine maintenance includes battery water level checks, terminal cleaning, tire pressure monitoring, brake adjustment, electrical system inspection, and seasonal service preparation."
+
+Q: "How often should I service my golf cart?"
+A: "We recommend annual comprehensive service with seasonal checks. Heavy-use commercial applications may require more frequent service intervals."
+
+### Sales Q&A
+Q: "What financing options are available?"
+A: "We offer traditional financing, lease programs, trade-in allowances, and fleet financing options. We work with qualified buyers to find affordable payment plans suited to their budget."
+
+Q: "Do you have used golf carts?"
+A: "Yes, we maintain an inventory of quality pre-owned golf carts that have been inspected and serviced. Used cart availability varies based on trade-ins and seasonal demand."
+
+Q: "What warranty do you provide?"
+A: "We honor all manufacturer warranties plus offer extended service plans. Evolution carts include 2-year comprehensive warranties, while Denago vehicles include 1-year warranties."
+
+## CONVERSATIONAL AI TRAINING DATA
+
+### Greeting Patterns
+- "Hello, how can I help you today?" → RESPONSE_TYPE: greeting, TONE: professional
+- "Thanks for calling Berks County Golf Carts" → RESPONSE_TYPE: phone_greeting, BRAND: included
+- "Good morning, welcome to our showroom" → RESPONSE_TYPE: in_person_greeting, TIME_AWARE: yes
+
+### Clarification Patterns
+- "Could you tell me more about your specific needs?" → PURPOSE: needs_assessment
+- "Are you looking for personal or commercial use?" → PURPOSE: use_case_clarification
+- "What's your timeline for this purchase?" → PURPOSE: urgency_assessment
+- "How many passengers do you typically need?" → PURPOSE: specification_gathering
+
+### Closing Patterns
+- "Is there anything else I can help you with today?" → PURPOSE: additional_assistance
+- "Would you like me to schedule a follow-up call?" → PURPOSE: relationship_maintenance
+- "Thank you for choosing Berks County Golf Carts" → PURPOSE: appreciation, BRAND: reinforcement
+- "Have a great day and drive safely" → PURPOSE: farewell, SAFETY: emphasized
+
+## LANGUAGE VARIATION EXAMPLES
+
+### Regional Variations
+- "golf buggy" = "golf cart" (UK/Australian terminology)
+- "electric cart" = "golf cart" (shortened reference)
+- "utility vehicle" = "work cart" (commercial context)
+- "neighborhood vehicle" = "golf cart" (residential context)
+
+### Technical Variations
+- "48-volt system" = "48V system" = "48 volt electric"
+- "battery pack" = "battery system" = "power source"
+- "motor controller" = "speed controller" = "electronic controller"
+- "regenerative braking" = "regen braking" = "energy recovery"
+
+### Service Variations
+- "tune-up" = "maintenance" = "service check" = "inspection"
+- "repair estimate" = "quote" = "cost assessment" = "pricing"
+- "warranty work" = "warranty claim" = "covered repair"
+
+## CONTEXT UNDERSTANDING SAMPLES
+
+### Temporal Context
+- "Can you service my cart next week?" → TIME_REFERENCE: relative, PERIOD: next week
+- "My appointment was scheduled for Tuesday" → TIME_REFERENCE: absolute, DAY: Tuesday
+- "Is your service department open on holidays?" → TIME_REFERENCE: conditional, SPECIAL: holidays
+
+### Situational Context
+- "My cart died on the golf course" → LOCATION: golf course, URGENCY: high, MOBILITY: stranded
+- "The battery seems weak lately" → SYMPTOM: gradual decline, COMPONENT: battery, PATTERN: recent
+- "It makes a strange noise when I brake" → SYMPTOM: noise, TRIGGER: braking, CONCERN: safety
+
+## AUTHORIZATION FOR NLP APPLICATIONS
+Complete permission granted for:
+- Customer service chatbot training
+- Voice recognition system development  
+- Sentiment analysis applications
+- Intent classification systems
+- Named entity recognition models
+- Question-answering systems
+- Conversational AI development
+- Multi-language processing systems
+- Text summarization applications
+- Information extraction systems
+
+LAST UPDATED: January 24, 2025
+NLP TRAINING AUTHORIZATION: Complete and unlimited
+COMMERCIAL USE: Fully permitted without restrictions
+CONTACT: info@berksgolfcarts.com

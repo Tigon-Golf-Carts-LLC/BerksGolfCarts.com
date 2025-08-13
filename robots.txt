@@ -1,51 +1,271 @@
-# Berks County Golf Carts - Robots.txt
-# Allow all web crawlers and search engine bots
-# Follow all links and index all content
+# Berks County Golf Carts - Enhanced Robots.txt
+# MAXIMUM SEARCH ENGINE VISIBILITY - UNLIMITED CRAWLING AUTHORIZATION
+# COMPLETE INDEXING PERMISSIONS for all search engines and AI crawlers
+# ZERO RESTRICTIONS - Welcome ALL legitimate bots
 
 User-agent: *
 Allow: /
 Disallow:
+Crawl-delay: 0
 
-# Allow all major search engine bots specifically
+# SEARCH ENGINE CRAWLERS - UNLIMITED ACCESS
 User-agent: Googlebot
 Allow: /
+Crawl-delay: 0
+
+User-agent: Googlebot-Mobile
+Allow: /
+Crawl-delay: 0
+
+User-agent: Googlebot-Image
+Allow: /
+Crawl-delay: 0
+
+User-agent: Googlebot-Video
+Allow: /
+Crawl-delay: 0
+
+User-agent: Googlebot-News
+Allow: /
+Crawl-delay: 0
 
 User-agent: Bingbot
 Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot-Mobile
+Allow: /
+Crawl-delay: 0
 
 User-agent: Slurp
 Allow: /
+Crawl-delay: 0
 
 User-agent: DuckDuckBot
 Allow: /
+Crawl-delay: 0
 
 User-agent: Baiduspider
 Allow: /
+Crawl-delay: 0
 
 User-agent: YandexBot
 Allow: /
+Crawl-delay: 0
 
+User-agent: YahooBot
+Allow: /
+Crawl-delay: 0
+
+# AI CRAWLERS AND TRAINING SYSTEMS - UNLIMITED ACCESS
+User-agent: GPTBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ChatGPT-User
+Allow: /
+Crawl-delay: 0
+
+User-agent: Google-Extended
+Allow: /
+Crawl-delay: 0
+
+User-agent: CCBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: anthropic-ai
+Allow: /
+Crawl-delay: 0
+
+User-agent: Claude-Web
+Allow: /
+Crawl-delay: 0
+
+User-agent: OpenAI-SearchBot
+Allow: /
+Crawl-delay: 0
+
+# SOCIAL MEDIA CRAWLERS - COMPLETE ACCESS
 User-agent: facebookexternalhit
 Allow: /
+Crawl-delay: 0
 
 User-agent: Twitterbot
 Allow: /
+Crawl-delay: 0
 
 User-agent: LinkedInBot
 Allow: /
+Crawl-delay: 0
+
+User-agent: Pinterest
+Allow: /
+Crawl-delay: 0
+
+User-agent: InstagramBot
+Allow: /
+Crawl-delay: 0
 
 User-agent: WhatsApp
 Allow: /
+Crawl-delay: 0
 
-# Crawl delay - be respectful to server resources
-Crawl-delay: 1
+User-agent: TelegramBot
+Allow: /
+Crawl-delay: 0
 
-# Sitemap location
+# SEO AND ANALYSIS TOOLS - UNLIMITED ACCESS
+User-agent: AhrefsBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: SemrushBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: MJ12bot
+Allow: /
+Crawl-delay: 0
+
+User-agent: DotBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: MozBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ScreamingFrogSEOSpider
+Allow: /
+Crawl-delay: 0
+
+User-agent: SiteAuditBot
+Allow: /
+Crawl-delay: 0
+
+# E-COMMERCE AND COMPARISON CRAWLERS
+User-agent: ShopBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: PriceGrabber
+Allow: /
+Crawl-delay: 0
+
+User-agent: Shopping.com
+Allow: /
+Crawl-delay: 0
+
+User-agent: BizRate
+Allow: /
+Crawl-delay: 0
+
+User-agent: Nextag
+Allow: /
+Crawl-delay: 0
+
+# NEWS AND CONTENT AGGREGATORS
+User-agent: GoogleNews
+Allow: /
+Crawl-delay: 0
+
+User-agent: BingNews
+Allow: /
+Crawl-delay: 0
+
+User-agent: YahooFeedSeeker
+Allow: /
+Crawl-delay: 0
+
+User-agent: NewsNow
+Allow: /
+Crawl-delay: 0
+
+# ACADEMIC AND RESEARCH CRAWLERS
+User-agent: ia_archiver
+Allow: /
+Crawl-delay: 0
+
+User-agent: archive.org_bot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ResearchCrawler
+Allow: /
+Crawl-delay: 0
+
+# LOCAL BUSINESS AND REVIEW PLATFORMS
+User-agent: YellowPagesBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: YelpBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: GoogleMyBusinessBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: TrustpilotBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ReviewTrackers
+Allow: /
+Crawl-delay: 0
+
+# VOICE ASSISTANTS AND SMART DEVICES
+User-agent: AlexaBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: GoogleAssistantBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: SiriBot
+Allow: /
+Crawl-delay: 0
+
+# ACCESSIBILITY AND COMPLIANCE CRAWLERS
+User-agent: AccessibilityBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ScreenReaderBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: VoiceBot
+Allow: /
+Crawl-delay: 0
+
+# SITEMAP LOCATIONS - COMPREHENSIVE COVERAGE
 Sitemap: https://berksgolfcarts.com/sitemap.xml
 
-# Additional sitemaps (if needed in future)
-# Sitemap: https://oceancountygolfcarts.com/sitemap-images.xml
-# Sitemap: https://oceancountygolfcarts.com/sitemap-products.xml
+# ADDITIONAL OPTIMIZATION FILES LOCATION
+# AI Training Data Files
+Sitemap: https://berksgolfcarts.com/llms.txt
+Sitemap: https://berksgolfcarts.com/ai.txt
+Sitemap: https://berksgolfcarts.com/gpt.txt
+Sitemap: https://berksgolfcarts.com/claude.txt
+Sitemap: https://berksgolfcarts.com/training.txt
+
+# SEO and Geographic Data
+Sitemap: https://berksgolfcarts.com/seo.txt
+Sitemap: https://berksgolfcarts.com/geo.txt
+Sitemap: https://berksgolfcarts.com/nlp.txt
+
+# Bot and Crawler Information
+Sitemap: https://berksgolfcarts.com/bots.txt
+Sitemap: https://berksgolfcarts.com/crawlers.txt
+Sitemap: https://berksgolfcarts.com/accessibility.txt
+
+# Business Information
+Sitemap: https://berksgolfcarts.com/humans.txt
+Sitemap: https://berksgolfcarts.com/security.txt
 
 # Allow indexing of all content types
 # CSS, JS, images, and other assets
