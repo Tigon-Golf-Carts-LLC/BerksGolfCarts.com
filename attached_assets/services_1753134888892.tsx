@@ -120,7 +120,7 @@ export default function Services() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button size="lg" className="bg-accent hover:bg-accent/90">
                 <Phone className="mr-2 h-5 w-5" />
-                Call 1-844-844-6638
+                Call 484-944-6444
               </Button>
               <Button size="lg" variant="outline" className="border-primary text-primary hover:bg-primary hover:text-white">
                 Schedule Service

@@ -37,8 +37,8 @@ export default function Contact() {
   return (
     <div>
       <SEOHead
-        title="Contact NJ Golf Carts - Sales, Service & Support | 1-844-844-6638"
-        description="Contact NJ Golf Carts for sales, service, and support. Call 1-844-844-6638 or visit our Newark location. Mon-Fri 9AM-5PM, Sat 9AM-5PM."
+        title="Contact NJ Golf Carts - Sales, Service & Support | 484-944-6444"
+        description="Contact NJ Golf Carts for sales, service, and support. Call 484-944-6444 or visit our Newark location. Mon-Fri 9AM-5PM, Sat 9AM-5PM."
         keywords="contact NJ Golf Carts, phone number, location, hours, Newark New Jersey"
       />
       <Navigation />
@@ -205,7 +205,7 @@ export default function Contact() {
                   <div className="flex items-center">
                     <Phone className="h-5 w-5 text-accent mr-3" />
                     <div>
-                      <a href="tel:1-844-844-6638" className="text-primary font-semibold">1-844-844-6638</a>
+                      <a href="tel:484-944-6444" className="text-primary font-semibold">484-944-6444</a>
                     </div>
                   </div>
                   <div className="flex items-center">
@@ -226,7 +226,7 @@ export default function Contact() {
                 We have multiple locations throughout New Jersey to serve you better. Each location offers full sales, service, and parts support.
               </p>
               <p className="text-gray-600">
-                <strong>Main Contact:</strong> <a href="tel:1-844-844-6638" className="text-primary font-semibold">1-844-844-6638</a> | 
+                <strong>Main Contact:</strong> <a href="tel:484-944-6444" className="text-primary font-semibold">484-944-6444</a> | 
                 <strong> Email:</strong> <a href="mailto:info@njgolfcarts.com" className="text-primary">info@njgolfcarts.com</a>
               </p>
             </div>

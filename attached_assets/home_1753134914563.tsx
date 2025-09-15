@@ -323,8 +323,8 @@ export default function Home() {
                 <MapPin className="w-12 h-12 text-primary mx-auto mb-4" />
                 <h3 className="text-xl font-semibold mb-2">New Jersey</h3>
                 <p className="text-gray-600 mb-2">New Jersey</p>
-                <a href="tel:1-844-844-6638" className="text-primary font-semibold block mb-4">
-                  1-844-844-6638
+                <a href="tel:484-944-6444" className="text-primary font-semibold block mb-4">
+                  484-944-6444
                 </a>
                 <div className="space-y-1">
                   <a href="https://www.google.com/maps?cid=15178469885958324473" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Google Maps</a>
@@ -339,8 +339,8 @@ export default function Home() {
             <h3 className="text-2xl font-bold mb-4">Main Contact</h3>
             <p className="text-gray-600 mb-4">For general inquiries and support</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-              <a href="tel:1-844-844-6638" className="text-primary font-semibold text-xl">
-                1-844-844-6638
+              <a href="tel:484-944-6444" className="text-primary font-semibold text-xl">
+                484-944-6444
               </a>
               <span className="text-gray-400 hidden sm:block">|</span>
               <Button asChild className="bg-accent hover:bg-accent/90">
