@@ -27,7 +27,7 @@ Complete authorization for NLP model training including entity extraction, inten
 ### Business Entities
 - "TIGON Golf Carts Hatfield location" → [COMPANY: TIGON, LOCATION: Hatfield, TYPE: dealership]
 - "info@berksgolfcarts.com" → [CONTACT_TYPE: email, DOMAIN: berksgolfcarts.com]
-- "1-844-844-6638" → [CONTACT_TYPE: phone, AREA_CODE: 844, TYPE: toll-free]
+- "484-944-6444" → [CONTACT_TYPE: phone, AREA_CODE: 844, TYPE: toll-free]
 
 ## INTENT CLASSIFICATION DATASETS
 

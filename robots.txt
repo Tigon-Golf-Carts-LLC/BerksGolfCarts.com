@@ -284,6 +284,6 @@ Allow: /*.pdf
 # Location: Berks County, Pennsylvania
 # Services: Golf Cart Sales, Service, Rentals, Parts
 # Brands: DENAGO, Evolution
-# Phone: 1-844-844-6638
+# Phone: 484-944-6444
 # Email: info@berksgolfcarts.com
 # Coverage: All Berks County municipalities

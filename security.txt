@@ -2,7 +2,7 @@
 # RFC 9116 Security.txt Implementation
 
 Contact: mailto:security@berksgolfcarts.com
-Contact: tel:+1-844-844-6638
+Contact: tel:+484-944-6444
 Expires: 2025-12-31T23:59:59.000Z
 Preferred-Languages: en
 Canonical: https://berksgolfcarts.com/.well-known/security.txt
@@ -47,7 +47,7 @@ While we don't currently offer a formal bug bounty program, we appreciate respon
 
 # Security Contact Backup
 Secondary contact: info@berksgolfcarts.com
-Emergency contact: 1-844-844-6638 (business hours)
+Emergency contact: 484-944-6444 (business hours)
 
 # Policy Updates
 This security policy is reviewed quarterly and updated as needed.
