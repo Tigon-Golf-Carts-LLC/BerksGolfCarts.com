@@ -162,7 +162,7 @@ export default function PublishingPolicyPage() {
                 <p className="mb-2"><strong>Content and Marketing Department</strong></p>
                 <p className="mb-2">Berks County Golf Carts</p>
                 <p className="mb-2">Email: info@berksgolfcarts.com</p>
-                <p className="mb-2">Phone: 1-844-844-6638</p>
+                <p className="mb-2">Phone: 484-944-6444</p>
                 <p className="mb-2">For content corrections or suggestions</p>
                 <p className="mb-2">Website: berksgolfcarts.com</p>
                 <p>Response time: 24-48 hours for content inquiries</p>

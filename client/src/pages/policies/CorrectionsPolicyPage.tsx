@@ -57,7 +57,7 @@ export default function CorrectionsPolicyPage() {
               <h3 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Reporting Channels</h3>
               <ul className="list-disc pl-6 mb-6">
                 <li><strong>Email:</strong> info@berksgolfcarts.com with "Correction Request" in subject</li>
-                <li><strong>Phone:</strong> 1-844-844-6638 - ask for corrections department</li>
+                <li><strong>Phone:</strong> 484-944-6444 - ask for corrections department</li>
                 <li><strong>Website:</strong> Contact form with correction details</li>
                 <li><strong>In-Person:</strong> Report to any TIGON Golf Carts location</li>
                 <li><strong>Social Media:</strong> Direct message on Facebook or other platforms</li>
@@ -190,7 +190,7 @@ export default function CorrectionsPolicyPage() {
                 <p className="mb-2"><strong>Corrections and Content Accuracy Team</strong></p>
                 <p className="mb-2">Berks County Golf Carts</p>
                 <p className="mb-2">Email: info@berksgolfcarts.com (Subject: Correction Request)</p>
-                <p className="mb-2">Phone: 1-844-844-6638</p>
+                <p className="mb-2">Phone: 484-944-6444</p>
                 <p className="mb-2">TIGON Golf Carts Hatfield: 2333 Bethlehem Pike, Hatfield, PA 19440 | (215) 595-8736</p>
                 <p className="mb-2">TIGON Golf Carts Poconos: 1712 Pennsylvania 940, Pocono Pines, PA 18350 | (570) 643-0152</p>
                 <p className="mb-2">Website: berksgolfcarts.com</p>

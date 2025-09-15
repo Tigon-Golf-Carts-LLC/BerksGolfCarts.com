@@ -59,7 +59,7 @@ export default function Footer() {
           {/* Mobile: Contact Info */}
           <div className="md:hidden">
             <div className="space-y-2">
-              <p className="text-gray-900 font-semibold text-sm">Phone: 1-844-844-6638</p>
+              <p className="text-gray-900 font-semibold text-sm">Phone: 484-944-6444</p>
               <p className="text-gray-600 text-sm">Email: info@bucksgolfcarts.com</p>
               <div className="text-gray-600 text-sm">
                 <p>Mon-Fri: 9AM-5PM</p>
@@ -132,7 +132,7 @@ export default function Footer() {
                 <li><Link href="/policies/staffing-report" className="text-gray-600 hover:text-gray-900 text-sm">Staffing Report</Link></li>
               </ul>
               <div className="space-y-2">
-                <p className="text-gray-900 font-semibold text-sm">Phone: 1-844-844-6638</p>
+                <p className="text-gray-900 font-semibold text-sm">Phone: 484-944-6444</p>
                 <p className="text-gray-600 text-sm">Email: info@berksgolfcarts.com</p>
                 <div className="text-gray-600 text-sm">
                   <p>Mon-Fri: 9AM-5PM</p>

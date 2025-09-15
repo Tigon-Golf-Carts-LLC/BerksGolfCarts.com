@@ -181,7 +181,7 @@ export default function NewAboutPage() {
                     <div className="bg-white p-4 rounded-lg shadow">
                       <h4 className="font-semibold text-theme-orange">TIGON Golf Carts Pennsylvania</h4>
                       <p className="text-gray-600">Online Store - Serving All of Pennsylvania</p>
-                      <p className="text-gray-700">1-844-844-6638</p>
+                      <p className="text-gray-700">484-944-6444</p>
                     </div>
                   </div>
                 </div>
@@ -371,9 +371,9 @@ export default function NewAboutPage() {
                   Contact Us Today
                 </Button>
               </Link>
-              <a href="tel:1-844-844-6638">
+              <a href="tel:484-944-6444">
                 <Button size="lg" className="bg-white text-theme-primary hover:bg-gray-100">
-                  Call 1-844-844-6638
+                  Call 484-944-6444
                 </Button>
               </a>
             </div>
@@ -390,7 +390,7 @@ export default function NewAboutPage() {
                   <CardTitle>Call Us</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-2xl font-bold text-theme-orange mb-2">1-844-844-6638</p>
+                  <p className="text-2xl font-bold text-theme-orange mb-2">484-944-6444</p>
                   <p className="text-gray-600">Available 7 days a week</p>
                 </CardContent>
               </Card>

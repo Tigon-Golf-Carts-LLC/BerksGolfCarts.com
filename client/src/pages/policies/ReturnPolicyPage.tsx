@@ -68,7 +68,7 @@ export default function ReturnPolicyPage() {
               <h3 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Authorization Required</h3>
               <p className="mb-4">All returns must be pre-authorized. To initiate a return:</p>
               <ul className="list-disc pl-6 mb-6">
-                <li>Contact us at info@berksgolfcarts.com or 1-844-844-6638</li>
+                <li>Contact us at info@berksgolfcarts.com or 484-944-6444</li>
                 <li>Provide order number and reason for return</li>
                 <li>Receive return authorization number (RMA)</li>
                 <li>Include RMA number with returned item</li>
@@ -114,7 +114,7 @@ export default function ReturnPolicyPage() {
                 <p className="mb-2"><strong>Returns Department</strong></p>
                 <p className="mb-2">Berks County Golf Carts</p>
                 <p className="mb-2">Email: info@berksgolfcarts.com</p>
-                <p className="mb-2">Phone: 1-844-844-6638</p>
+                <p className="mb-2">Phone: 484-944-6444</p>
                 <p className="mb-2">TIGON Golf Carts Hatfield: 2333 Bethlehem Pike, Hatfield, PA 19440 | (215) 595-8736</p>
                 <p className="mb-2">TIGON Golf Carts Poconos: 1712 Pennsylvania 940, Pocono Pines, PA 18350 | (570) 643-0152</p>
                 <p>Website: berksgolfcarts.com</p>

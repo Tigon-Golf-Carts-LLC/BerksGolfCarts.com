@@ -36,7 +36,7 @@ export default function ShowroomPage() {
     {
       name: "TIGON Golf Carts Pennsylvania",
       address: "Online Store - Serving All of Pennsylvania",
-      phone: "1-844-844-6638",
+      phone: "484-944-6444",
       coordinates: "41.1169824,-77.6047047",
       googleMapsUrl: "https://www.google.com/maps?cid=13935683838976847185",
       youtubeUrl: "https://www.youtube.com/@TIGONGolfCartsPennsylvania",
