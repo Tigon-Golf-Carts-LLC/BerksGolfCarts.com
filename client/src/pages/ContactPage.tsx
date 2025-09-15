@@ -72,6 +72,11 @@ export default function ContactPage() {
   const contactInfo = [
     {
       icon: MapPin,
+      label: "Berks County Golf Carts",
+      value: "5585 Allentown Pike, Reading, PA 19605",
+    },
+    {
+      icon: MapPin,
       label: "TIGON Golf Carts Hatfield",
       value: "2333 Bethlehem Pike, Hatfield, PA 19440",
     },

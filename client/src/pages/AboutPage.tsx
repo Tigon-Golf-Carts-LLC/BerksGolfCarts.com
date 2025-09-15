@@ -220,6 +220,13 @@ export default function AboutPage() {
               <div className="space-y-4 mb-6">
                 <div className="flex items-center gap-4">
                   <MapPin className="w-6 h-6 text-theme-orange" />
+                  <div>
+                    <span className="text-gray-700 font-medium">Berks County Golf Carts</span>
+                    <p className="text-gray-600 text-sm">5585 Allentown Pike, Reading, PA 19605</p>
+                  </div>
+                </div>
+                <div className="flex items-center gap-4">
+                  <MapPin className="w-6 h-6 text-theme-orange" />
                   <span className="text-gray-700 font-medium">TIGON Golf Carts Poconos</span>
                 </div>
                 <div className="flex items-center gap-4">

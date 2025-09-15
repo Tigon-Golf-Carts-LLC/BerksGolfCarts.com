@@ -21,7 +21,7 @@ export default function Footer() {
           {/* Company Description */}
           <div className="md:hidden">
             <p className="text-gray-600 text-sm leading-relaxed">
-              Bucks County's premier golf cart dealership serving customers across 
+              Berks County's premier golf cart dealership serving customers across 
               the region with quality carts and expert service.
             </p>
           </div>
@@ -59,8 +59,10 @@ export default function Footer() {
           {/* Mobile: Contact Info */}
           <div className="md:hidden">
             <div className="space-y-2">
+              <p className="text-gray-900 font-semibold text-sm">5585 Allentown Pike</p>
+              <p className="text-gray-600 text-sm">Reading, PA 19605</p>
               <p className="text-gray-900 font-semibold text-sm">Phone: 484-944-6444</p>
-              <p className="text-gray-600 text-sm">Email: info@bucksgolfcarts.com</p>
+              <p className="text-gray-600 text-sm">Email: info@berksgolfcarts.com</p>
               <div className="text-gray-600 text-sm">
                 <p>Mon-Fri: 9AM-5PM</p>
                 <p>Sat: 9AM-5PM</p>
@@ -132,6 +134,8 @@ export default function Footer() {
                 <li><Link href="/policies/staffing-report" className="text-gray-600 hover:text-gray-900 text-sm">Staffing Report</Link></li>
               </ul>
               <div className="space-y-2">
+                <p className="text-gray-900 font-semibold text-sm">5585 Allentown Pike</p>
+                <p className="text-gray-600 text-sm">Reading, PA 19605</p>
                 <p className="text-gray-900 font-semibold text-sm">Phone: 484-944-6444</p>
                 <p className="text-gray-600 text-sm">Email: info@berksgolfcarts.com</p>
                 <div className="text-gray-600 text-sm">
