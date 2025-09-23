@@ -4,9 +4,10 @@ export default function TermsConditionsPage() {
   return (
     <>
       <SEOHead 
-        title="Terms & Conditions | Berks County Golf Carts"
-        description="Read the complete terms and conditions for Berks County Golf Carts. Understand your rights and responsibilities when purchasing, renting, or servicing golf carts in Pennsylvania."
+        title="Terms & Conditions"
+        description="Complete terms and conditions for Berks County Golf Carts sales, rentals, and service. Understand your rights and responsibilities in Pennsylvania. Call 484-944-6444."
         keywords="terms conditions, Berks County golf carts, Pennsylvania golf cart terms, legal agreement"
+        canonicalUrl="https://berksgolfcarts.com/policies/terms-conditions"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">

@@ -10,9 +10,11 @@ export default function EvolutionClassic4Plus() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® CLASSIC 4 PLUS - Premium Golf Cart | Ocean County Golf Carts"
-        description="Experience the EVOLUTION® CLASSIC 4 PLUS with timeless design and modern electric performance. Classic styling meets contemporary technology."
-        keywords="EVOLUTION CLASSIC 4 PLUS, classic golf cart, premium electric vehicle, traditional styling, EVOLUTION dealer Ocean County"
+        title="CLASSIC 4 PLUS"
+        description="Premium golf cart with timeless design and modern electric performance. Classic styling meets contemporary technology in Berks County, PA. Call 484-944-6444."
+        keywords="EVOLUTION CLASSIC 4 PLUS, classic golf cart, premium electric vehicle, traditional styling, EVOLUTION dealer Berks County PA"
+        canonicalUrl="https://berksgolfcarts.com/vehicles/evolution-classic-4-plus"
+        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OO82J1mtQEyokt1GsD08YQ_vk-WDImPSSq1axdn5SN7Mw_1753301595303.png"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">

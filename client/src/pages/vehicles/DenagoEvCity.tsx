@@ -11,17 +11,18 @@ export default function DenagoEvCity() {
   return (
     <>
       <SEOHead 
-        title="DENAGO® EV CITY - Urban Electric Vehicle | Bucks County Golf Carts"
-        description="Discover the DENAGO EV CITY lineup and its unique features designed for urban mobility. Street-legal NEV perfect for city transportation and neighborhood use in Bucks County, PA."
-        keywords="DENAGO EV CITY, street legal electric vehicle, NEV, urban mobility, DENAGO dealer Bucks County PA"
-        canonicalUrl="https://bucksgolfcarts.com/vehicles/denago-ev-city"
+        title="EV CITY"
+        description="Urban electric vehicle designed for city transportation and neighborhood use. Street-legal NEV with 40-50 mile range perfect for Berks County communities. Call 484-944-6444."
+        keywords="DENAGO EV CITY, street legal electric vehicle, NEV, urban mobility, DENAGO dealer Berks County PA"
+        canonicalUrl="https://berksgolfcarts.com/vehicles/denago-ev-city"
+        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OO82J1mtQEyokt1GsD08YQ_vk-WDImPSSq1axdn5SN7Mw_1753301595303.png"
       />
       <VehicleSchema 
         name="DENAGO EV CITY"
         brand="DENAGO"
         image="DENAGONEVCITY_1751893047472_1753135231313.jpg"
         description="Discover the EV CITY lineup and its unique features designed for urban mobility. Street-legal NEV perfect for city transportation and neighborhood use."
-        url="https://bucksgolfcarts.com/vehicles/denago-ev-city"
+        url="https://berksgolfcarts.com/vehicles/denago-ev-city"
         features={["Street Legal NEV Certified", "40-50 mile range", "25 mph top speed", "4 passenger seating", "Urban mobility design"]}
       />
       

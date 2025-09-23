@@ -10,6 +10,7 @@ import SchemaMarkup, {
   generateBreadcrumbSchema,
   generateOfferCatalogSchema
 } from "@/components/SchemaMarkup";
+import SEOHead from "@/components/SEOHead";
 
 
 export default function InventoryPage() {
@@ -45,15 +46,23 @@ export default function InventoryPage() {
   }
 
   const breadcrumbItems = [
-    { name: "Home", url: "https://oceancountygolfcarts.com" },
-    { name: "Inventory", url: "https://oceancountygolfcarts.com/inventory" }
+    { name: "Home", url: "https://berksgolfcarts.com" },
+    { name: "Inventory", url: "https://berksgolfcarts.com/inventory" }
   ];
 
   return (
-    <div className="min-h-screen">
-      {/* Schema Markup */}
-      <SchemaMarkup schema={generateBreadcrumbSchema(breadcrumbItems)} />
-      {vehicles && <SchemaMarkup schema={generateOfferCatalogSchema(vehicles)} />}
+    <>
+      <SEOHead 
+        title="Golf Cart Inventory"
+        description="Browse our premium electric golf cart inventory from DENAGO and EVOLUTION. Find the perfect vehicle with advanced filtering options in Berks County, PA. Call 484-944-6444."
+        keywords="golf cart inventory Berks County PA, DENAGO EVOLUTION golf carts, electric vehicles, premium golf carts Pennsylvania"
+        ogImage="/attached_assets/a-photograph-of-a-bright-and-airy-modern_cSGtJe7oTWCsurFpyhqrJg_CXQ9jYUGRP2_wh-uk2Htkg_1753199147926.png"
+      />
+      
+      <div className="min-h-screen">
+        {/* Schema Markup */}
+        <SchemaMarkup schema={generateBreadcrumbSchema(breadcrumbItems)} />
+        {vehicles && <SchemaMarkup schema={generateOfferCatalogSchema(vehicles)} />}
       {/* Hero Section */}
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/a-photograph-of-a-bright-and-airy-modern_cSGtJe7oTWCsurFpyhqrJg_CXQ9jYUGRP2_wh-uk2Htkg_1753199147926.png')"}}>
         <div className="max-w-7xl mx-auto text-center">
@@ -123,11 +132,12 @@ export default function InventoryPage() {
               </Button>
             </Link>
             <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-blue-600 w-full sm:w-auto">
-              Call (732) 908-7166
+              Call 484-944-6444
             </Button>
           </div>
         </div>
       </section>
-    </div>
+      </div>
+    </>
   );
 }

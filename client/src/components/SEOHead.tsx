@@ -6,6 +6,9 @@ interface SEOHeadProps {
   keywords?: string;
   canonicalUrl?: string;
   townName?: string;
+  ogImage?: string;
+  ogImageWidth?: string;
+  ogImageHeight?: string;
 }
 
 export default function SEOHead({ 
@@ -13,7 +16,10 @@ export default function SEOHead({
   description, 
   keywords = "golf carts, Berks County, electric golf carts, golf cart sales, golf cart service", 
   canonicalUrl,
-  townName 
+  townName,
+  ogImage = "/attached_assets/berks county golf carts (3)_1753301074190.png",
+  ogImageWidth = "1200",
+  ogImageHeight = "630"
 }: SEOHeadProps) {
   useEffect(() => {
     // Set page title
@@ -93,6 +99,9 @@ export default function SEOHead({
     updateOGTag("og:title", title);
     updateOGTag("og:description", description);
     updateOGTag("og:type", "website");
+    updateOGTag("og:image", ogImage);
+    updateOGTag("og:image:width", ogImageWidth);
+    updateOGTag("og:image:height", ogImageHeight);
     if (canonicalUrl) {
       updateOGTag("og:url", canonicalUrl);
     }
@@ -113,13 +122,14 @@ export default function SEOHead({
     updateTwitterTag("twitter:card", "summary_large_image");
     updateTwitterTag("twitter:title", title);
     updateTwitterTag("twitter:description", description);
+    updateTwitterTag("twitter:image", ogImage);
     
     // Structured Data (JSON-LD)
     if (townName) {
       const structuredData = {
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
-        "name": `Bucks County Golf Carts - ${townName}`,
+        "name": `Berks County Golf Carts - ${townName}`,
         "description": description,
         "address": {
           "@type": "PostalAddress",
@@ -127,11 +137,11 @@ export default function SEOHead({
           "addressRegion": "PA",
           "addressCountry": "US"
         },
-        "telephone": "(215) 555-0123",
-        "email": "info@bucksgolfcarts.com",
+        "telephone": "484-944-6444",
+        "email": "info@berksgolfcarts.com",
         "url": canonicalUrl,
-        "logo": "https://bucksgolfcarts.com/assets/Bucks County Golf Carts (3)_1753284044185.png",
-        "image": "https://bucksgolfcarts.com/assets/Bucks County Golf Carts (3)_1753284044185.png",
+        "logo": "https://berksgolfcarts.com/attached_assets/berks county golf carts (3)_1753301074190.png",
+        "image": "https://berksgolfcarts.com/attached_assets/berks county golf carts (3)_1753301074190.png",
         "serviceArea": {
           "@type": "GeoCircle",
           "geoMidpoint": {
@@ -202,7 +212,7 @@ export default function SEOHead({
         document.head.appendChild(script);
       }
     }
-  }, [title, description, keywords, canonicalUrl, townName]);
+  }, [title, description, keywords, canonicalUrl, townName, ogImage, ogImageWidth, ogImageHeight]);
 
   return null;
 }

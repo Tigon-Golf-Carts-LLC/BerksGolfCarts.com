@@ -197,9 +197,9 @@ export default function RentalsPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Cart Rentals - Ocean County Golf Carts"
-        description="Rent premium golf carts in Ocean County, NJ. Daily, weekly, and monthly rental options available with full insurance and delivery service."
-        keywords="golf cart rental, Ocean County rentals, golf cart hire, New Jersey golf cart rental"
+        title="Why Choose Our Golf Cart Rentals?"
+        description="Rent premium golf carts in Berks County with flexible daily, weekly, and monthly options. Street legal with full insurance and delivery service. Call 484-944-6444."
+        keywords="golf cart rental Berks County PA, Pennsylvania golf cart hire, street legal golf cart rental, golf cart delivery service"
       />
       
       <div className="min-h-screen bg-gray-50">

@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Wrench, Settings, Battery, Truck, Shield, Star } from "lucide-react";
+import SEOHead from "@/components/SEOHead";
 
 
 export default function ServicesPage() {
@@ -80,7 +81,15 @@ export default function ServicesPage() {
   ];
 
   return (
-    <div className="min-h-screen bg-white">
+    <>
+      <SEOHead 
+        title="Professional Services"
+        description="Expert golf cart maintenance, repair, and customization services in Berks County. Certified technicians with warranty service and genuine parts. Call 484-944-6444."
+        keywords="golf cart service Berks County PA, golf cart repair, maintenance, battery service, customization, certified technicians"
+        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OO82J1mtQEyokt1GsD08YQ_vk-WDImPSSq1axdn5SN7Mw_1753301595303.png"
+      />
+      
+      <div className="min-h-screen bg-white">
       {/* Hero Section */}
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OO82J1mtQEyokt1GsD08YQ_vk-WDImPSSq1axdn5SN7Mw_1753301595303.png')"}}>
         <div className="max-w-7xl mx-auto text-center">
@@ -221,5 +230,6 @@ export default function ServicesPage() {
         </div>
       </section>
     </div>
+    </>
   );
 }
