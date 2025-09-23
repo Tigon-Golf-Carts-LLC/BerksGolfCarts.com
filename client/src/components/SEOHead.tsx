@@ -137,7 +137,7 @@ export default function SEOHead({
           "addressRegion": "PA",
           "addressCountry": "US"
         },
-        "telephone": "484-944-6444",
+        "telephone": "1-844-844-6638",
         "email": "info@berksgolfcarts.com",
         "url": canonicalUrl,
         "logo": "https://berksgolfcarts.com/attached_assets/berks county golf carts (3)_1753301074190.png",

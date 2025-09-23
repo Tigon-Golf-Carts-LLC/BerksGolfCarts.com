@@ -22,7 +22,7 @@ export default function HomePage() {
       {/* SEO and Schema Markup */}
       <SEOHead 
         title="Berks County Golf Carts Premier Dealership"
-        description="Premier electric golf cart dealership serving all Berks County municipalities with Denago and Evolution sales, service, rentals, and financing. Call 484-944-6444."
+        description="Premier electric golf cart dealership serving all Berks County municipalities with Denago and Evolution sales, service, rentals, and financing. Call 1-844-844-6638."
         keywords="golf carts Berks County PA, electric golf carts Pennsylvania, Denago golf carts, Evolution golf carts, golf cart sales service rentals"
         canonicalUrl="https://berksgolfcarts.com/"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OO82J1mtQEyokt1GsD08YQ_vk-WDImPSSq1axdn5SN7Mw_1753301595303.png"

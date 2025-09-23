@@ -198,7 +198,7 @@ export default function RentalsPage() {
     <>
       <SEOHead 
         title="Why Choose Our Golf Cart Rentals?"
-        description="Rent premium golf carts in Berks County with flexible daily, weekly, and monthly options. Street legal with full insurance and delivery service. Call 484-944-6444."
+        description="Rent premium golf carts in Berks County with flexible daily, weekly, and monthly options. Street legal with full insurance and delivery service. Call 1-844-844-6638."
         keywords="golf cart rental Berks County PA, Pennsylvania golf cart hire, street legal golf cart rental, golf cart delivery service"
       />
       

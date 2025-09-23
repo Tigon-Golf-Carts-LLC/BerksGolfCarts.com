@@ -12,7 +12,7 @@ export default function DenagoEvCity() {
     <>
       <SEOHead 
         title="EV CITY"
-        description="Urban electric vehicle designed for city transportation and neighborhood use. Street-legal NEV with 40-50 mile range perfect for Berks County communities. Call 484-944-6444."
+        description="Urban electric vehicle designed for city transportation and neighborhood use. Street-legal NEV with 40-50 mile range perfect for Berks County communities. Call 1-844-844-6638."
         keywords="DENAGO EV CITY, street legal electric vehicle, NEV, urban mobility, DENAGO dealer Berks County PA"
         canonicalUrl="https://berksgolfcarts.com/vehicles/denago-ev-city"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OO82J1mtQEyokt1GsD08YQ_vk-WDImPSSq1axdn5SN7Mw_1753301595303.png"

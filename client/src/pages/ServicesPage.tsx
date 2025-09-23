@@ -84,7 +84,7 @@ export default function ServicesPage() {
     <>
       <SEOHead 
         title="Professional Services"
-        description="Expert golf cart maintenance, repair, and customization services in Berks County. Certified technicians with warranty service and genuine parts. Call 484-944-6444."
+        description="Expert golf cart maintenance, repair, and customization services in Berks County. Certified technicians with warranty service and genuine parts. Call 1-844-844-6638."
         keywords="golf cart service Berks County PA, golf cart repair, maintenance, battery service, customization, certified technicians"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OO82J1mtQEyokt1GsD08YQ_vk-WDImPSSq1axdn5SN7Mw_1753301595303.png"
       />

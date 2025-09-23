@@ -11,7 +11,7 @@ export default function EvolutionClassic4Plus() {
     <>
       <SEOHead 
         title="CLASSIC 4 PLUS"
-        description="Premium golf cart with timeless design and modern electric performance. Classic styling meets contemporary technology in Berks County, PA. Call 484-944-6444."
+        description="Premium golf cart with timeless design and modern electric performance. Classic styling meets contemporary technology in Berks County, PA. Call 1-844-844-6638."
         keywords="EVOLUTION CLASSIC 4 PLUS, classic golf cart, premium electric vehicle, traditional styling, EVOLUTION dealer Berks County PA"
         canonicalUrl="https://berksgolfcarts.com/vehicles/evolution-classic-4-plus"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OO82J1mtQEyokt1GsD08YQ_vk-WDImPSSq1axdn5SN7Mw_1753301595303.png"

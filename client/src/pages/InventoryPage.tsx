@@ -54,7 +54,7 @@ export default function InventoryPage() {
     <>
       <SEOHead 
         title="Golf Cart Inventory"
-        description="Browse our premium electric golf cart inventory from DENAGO and EVOLUTION. Find the perfect vehicle with advanced filtering options in Berks County, PA. Call 484-944-6444."
+        description="Browse our premium electric golf cart inventory from DENAGO and EVOLUTION. Find the perfect vehicle with advanced filtering options in Berks County, PA. Call 1-844-844-6638."
         keywords="golf cart inventory Berks County PA, DENAGO EVOLUTION golf carts, electric vehicles, premium golf carts Pennsylvania"
         ogImage="/attached_assets/a-photograph-of-a-bright-and-airy-modern_cSGtJe7oTWCsurFpyhqrJg_CXQ9jYUGRP2_wh-uk2Htkg_1753199147926.png"
       />
