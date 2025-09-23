@@ -36,7 +36,7 @@ export default function ShowroomPage() {
     {
       name: "TIGON Golf Carts Pennsylvania",
       address: "Online Store - Serving All of Pennsylvania",
-      phone: "484-944-6444",
+      phone: "1-844-844-6638",
       coordinates: "41.1169824,-77.6047047",
       googleMapsUrl: "https://www.google.com/maps?cid=13935683838976847185",
       youtubeUrl: "https://www.youtube.com/@TIGONGolfCartsPennsylvania",
@@ -50,8 +50,8 @@ export default function ShowroomPage() {
   return (
     <>
       <SEOHead 
-        title="Berks County Golf Cart Showroom | TIGON Golf Carts Locations PA"
-        description="Visit our TIGON Golf Cart showroom locations serving Berks County, PA. Poconos, Hatfield, and online locations with complete DENAGO and EVOLUTION golf cart lineup."
+        title="Berks County Golf Cart Showroom"
+        description="Visit our TIGON Golf Cart showroom locations serving Berks County, PA. Poconos, Hatfield, and online locations with complete DENAGO and EVOLUTION golf cart lineup. Call 1-844-844-6638."
         keywords="golf cart showroom Berks County, TIGON Golf Carts Pennsylvania, golf cart dealership Poconos, golf cart sales Hatfield PA, DENAGO EVOLUTION showroom"
         canonicalUrl="https://berksgolfcarts.com/showroom"
       />

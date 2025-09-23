@@ -8,8 +8,8 @@ export default function ThankYouPage() {
   return (
     <div className="min-h-screen bg-gray-50">
       <SEOHead 
-        title="Thank You - Berks County Golf Carts"
-        description="Thank you for contacting Berks County Golf Carts. We'll respond to your inquiry within 24 hours. Serving all 72 Berks County municipalities."
+        title="Thank You for Your Message!"
+        description="Thank you for contacting Berks County Golf Carts. We'll respond to your inquiry within 24 hours. Serving all 72 Berks County municipalities. Call 1-844-844-6638."
         keywords="thank you, contact confirmation, Berks County Golf Carts, TIGON Golf Carts"
       />
       
@@ -57,10 +57,10 @@ export default function ThankYouPage() {
                 </p>
                 <div className="space-y-3">
                   <a 
-                    href="tel:484-944-6444" 
+                    href="tel:1-844-844-6638" 
                     className="block text-2xl font-bold text-theme-orange hover:text-orange-300 transition-colors"
                   >
-                    484-944-6444
+                    1-844-844-6638
                   </a>
                   <div className="text-sm text-gray-300">
                     <p>Monday-Friday: 9:00 AM - 5:00 PM</p>

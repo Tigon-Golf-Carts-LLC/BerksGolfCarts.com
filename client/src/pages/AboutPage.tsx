@@ -40,8 +40,8 @@ export default function AboutPage() {
     <div className="min-h-screen bg-white">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="About Berks County Golf Carts - Premier Golf Cart Dealership Since 2010"
-        description="Learn about Berks County Golf Carts, Pennsylvania's premier golf cart dealership since 2010. Expert team, authorized Denago and Evolution dealer with comprehensive service."
+        title="About Berks County Golf Carts"
+        description="Learn about Berks County Golf Carts, Pennsylvania's premier golf cart dealership since 2010. Expert team, authorized Denago and Evolution dealer with comprehensive service. Call 1-844-844-6638."
         keywords="about Berks County Golf Carts, golf cart dealership Pennsylvania, Denago Evolution dealer, golf cart service team"
         canonicalUrl="https://berksgolfcarts.com/about"
       />
@@ -306,7 +306,7 @@ export default function AboutPage() {
               Visit Our Showroom
             </Button>
             <Button size="lg" variant="outline" className="text-white border-white hover:bg-white hover:text-blue-600">
-              Call 484-944-6444
+              Call 1-844-844-6638
             </Button>
           </div>
         </div>

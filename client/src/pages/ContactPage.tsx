@@ -98,7 +98,7 @@ export default function ContactPage() {
     {
       icon: Phone,
       label: "Main Line",
-      value: "484-944-6444",
+      value: "1-844-844-6638",
     },
     {
       icon: Mail,
@@ -122,8 +122,8 @@ export default function ContactPage() {
   return (
     <>
       <SEOHead 
-        title="Contact Berks County Golf Carts - Get in Touch for Sales & Service"
-        description="Contact Berks County Golf Carts for sales, service, and support. Visit our TIGON Golf Carts locations or call 484-944-6444. Serving all 72 Berks County municipalities."
+        title="Contact Berks County Golf Carts"
+        description="Get in touch with our team for sales, service, and support throughout Pennsylvania Dutch Country. Visit our TIGON Golf Carts locations. Call 1-844-844-6638."
         keywords="contact Berks County golf carts, TIGON Golf Carts, golf cart sales Pennsylvania, Hatfield showroom, Poconos showroom"
       />
       

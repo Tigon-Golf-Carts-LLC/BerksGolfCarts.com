@@ -4,8 +4,8 @@ export default function ReturnPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Return Policy | Berks County Golf Carts"
-        description="Learn about Berks County Golf Carts return policy for golf cart purchases, accessories, and parts. Understand return conditions, timelines, and procedures."
+        title="Return Policy"
+        description="Learn about Berks County Golf Carts return policy for golf cart purchases, accessories, and parts. Understand return conditions, timelines, and procedures. Call 1-844-844-6638."
         keywords="return policy, golf cart returns, Berks County golf carts, refund policy Pennsylvania"
       />
       
@@ -114,7 +114,7 @@ export default function ReturnPolicyPage() {
                 <p className="mb-2"><strong>Returns Department</strong></p>
                 <p className="mb-2">Berks County Golf Carts</p>
                 <p className="mb-2">Email: info@berksgolfcarts.com</p>
-                <p className="mb-2">Phone: 484-944-6444</p>
+                <p className="mb-2">Phone: 1-844-844-6638</p>
                 <p className="mb-2">TIGON Golf Carts Hatfield: 2333 Bethlehem Pike, Hatfield, PA 19440 | (215) 595-8736</p>
                 <p className="mb-2">TIGON Golf Carts Poconos: 1712 Pennsylvania 940, Pocono Pines, PA 18350 | (570) 643-0152</p>
                 <p>Website: berksgolfcarts.com</p>
