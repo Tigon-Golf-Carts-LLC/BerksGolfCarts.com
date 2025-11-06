@@ -44,7 +44,7 @@ export default function VehicleSchema({
         "seller": {
           "@type": "Organization",
           "name": "Berks County Golf Carts",
-          "telephone": "(215) 555-0123",
+          "telephone": "1-844-844-6638",
           "email": "info@berksgolfcarts.com",
           "address": {
             "@type": "PostalAddress",

@@ -29,7 +29,7 @@ export default function HomePage() {
       />
       <OrganizationSchema pageType="home" />
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-theme-primary via-blue-800 to-theme-primary text-white py-20 px-4 bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(59, 130, 246, 0.8), rgba(14, 46, 85, 0.8)), url('/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OO82J1mtQEyokt1GsD08YQ_vk-WDImPSSq1axdn5SN7Mw_1753301595303.png')"}}>
+      <section className="relative bg-gradient-to-br from-theme-primary via-blue-800 to-theme-primary text-white py-20 px-4 bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(59, 130, 246, 0.8), rgba(14, 46, 85, 0.8)), url('https://berksgolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OO82J1mtQEyokt1GsD08YQ_vk-WDImPSSq1axdn5SN7Mw_1753301595303.png')"}}>
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
@@ -53,7 +53,7 @@ Berks County Golf Carts Premier Dealership
             </div>
             <div className="relative">
               <img 
-                src="/attached_assets/D6-XT6-4wd-color-PORTIMAO-BLUE_1753135231312.png" 
+                src="https://berksgolfcarts.com/attached_assets/D6-XT6-4wd-color-PORTIMAO-BLUE_1753135231312.png" 
                 alt="Golf Cart" 
                 className="w-full h-auto max-w-lg mx-auto"
               />
@@ -121,7 +121,7 @@ Berks County Golf Carts Premier Dealership
       <section className="py-16 px-4 bg-white">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Bucks County Golf Carts - Top Golf Cart and LSV Brands
+            Berks County Golf Carts - Top Golf Cart and LSV Brands
           </h2>
           <p className="text-xl text-gray-600 mb-12">
             We carry the most trusted names in Golf Carts and Low Speed Vehicles
@@ -194,7 +194,7 @@ Berks County Golf Carts Premier Dealership
             <Card className="overflow-hidden hover:shadow-lg transition-shadow">
               <div className="aspect-video bg-gray-200 relative overflow-hidden">
                 <img 
-                  src="/attached_assets/EVOLUTIOND5MAVERICK4PLUS_1751893115781_1753135350621.jpg" 
+                  src="https://berksgolfcarts.com/attached_assets/EVOLUTIOND5MAVERICK4PLUS_1751893115781_1753135350621.jpg" 
                   alt="Evolution D5 Maverick 4 Plus"
                   className="w-full h-full object-cover"
                 />
@@ -226,7 +226,7 @@ Berks County Golf Carts Premier Dealership
             <Card className="overflow-hidden hover:shadow-lg transition-shadow">
               <div className="aspect-video bg-gray-200 relative overflow-hidden">
                 <img 
-                  src="/attached_assets/EVOLUTIOND6MAXGT4_1751893159004_1753135350620.jpg" 
+                  src="https://berksgolfcarts.com/attached_assets/EVOLUTIOND6MAXGT4_1751893159004_1753135350620.jpg" 
                   alt="Evolution D6 Max GT4"
                   className="w-full h-full object-cover"
                 />
@@ -258,7 +258,7 @@ Berks County Golf Carts Premier Dealership
             <Card className="overflow-hidden hover:shadow-lg transition-shadow">
               <div className="aspect-video bg-gray-200 relative overflow-hidden">
                 <img 
-                  src="/attached_assets/DENAGONEVCITY_1751893047472_1753135231313.jpg" 
+                  src="https://berksgolfcarts.com/attached_assets/DENAGONEVCITY_1751893047472_1753135231313.jpg" 
                   alt="Denago EV City"
                   className="w-full h-full object-cover"
                 />

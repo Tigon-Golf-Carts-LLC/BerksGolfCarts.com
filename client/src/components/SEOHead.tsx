@@ -17,7 +17,7 @@ export default function SEOHead({
   keywords = "golf carts, Berks County, electric golf carts, golf cart sales, golf cart service", 
   canonicalUrl,
   townName,
-  ogImage = "/attached_assets/berks county golf carts (3)_1753301074190.png",
+  ogImage = "https://berksgolfcarts.com/attached_assets/berks county golf carts (3)_1753301074190.png",
   ogImageWidth = "1200",
   ogImageHeight = "630"
 }: SEOHeadProps) {
@@ -63,23 +63,23 @@ export default function SEOHead({
     // Set favicon
     const existingFavicon = document.querySelector('link[rel="icon"]');
     if (existingFavicon) {
-      existingFavicon.setAttribute("href", "/attached_assets/berks county golf carts (1)_1753301074190.png");
+      existingFavicon.setAttribute("href", "https://berksgolfcarts.com/attached_assets/berks county golf carts (1)_1753301074190.png");
     } else {
       const favicon = document.createElement("link");
       favicon.rel = "icon";
       favicon.type = "image/png";
-      favicon.href = "/attached_assets/berks county golf carts (1)_1753301074190.png";
+      favicon.href = "https://berksgolfcarts.com/attached_assets/berks county golf carts (1)_1753301074190.png";
       document.head.appendChild(favicon);
     }
     
     // Set apple touch icon
     const existingAppleIcon = document.querySelector('link[rel="apple-touch-icon"]');
     if (existingAppleIcon) {
-      existingAppleIcon.setAttribute("href", "/attached_assets/berks county golf carts (1)_1753301074190.png");
+      existingAppleIcon.setAttribute("href", "https://berksgolfcarts.com/attached_assets/berks county golf carts (1)_1753301074190.png");
     } else {
       const appleIcon = document.createElement("link");
       appleIcon.rel = "apple-touch-icon";
-      appleIcon.href = "/attached_assets/berks county golf carts (1)_1753301074190.png";
+      appleIcon.href = "https://berksgolfcarts.com/attached_assets/berks county golf carts (1)_1753301074190.png";
       document.head.appendChild(appleIcon);
     }
     

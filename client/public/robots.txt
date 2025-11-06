@@ -31,4 +31,4 @@ User-agent: LinkedInBot
 Allow: /
 
 # Sitemap
-Sitemap: https://bucksgolfcarts.com/sitemap.xml
+Sitemap: https://berksgolfcarts.com/sitemap.xml

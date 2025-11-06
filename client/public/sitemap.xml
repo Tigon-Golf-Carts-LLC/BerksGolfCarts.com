@@ -3,649 +3,649 @@
   
   <!-- Main Pages -->
   <url>
-    <loc>https://bucksgolfcarts.com/</loc>
+    <loc>https://berksgolfcarts.com/</loc>
     <priority>1.0</priority>
     <changefreq>weekly</changefreq>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/Bucks%20County%20Golf%20Carts%20(3)_1753284044185.png</image:loc>
-      <image:title>Bucks County Golf Carts Logo</image:title>
+      <image:loc>https://berksgolfcarts.com/attached_assets/Bucks%20County%20Golf%20Carts%20(3)_1753284044185.png</image:loc>
+      <image:title>Berks County Golf Carts Logo</image:title>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/inventory</loc>
+    <loc>https://berksgolfcarts.com/inventory</loc>
     <priority>0.9</priority>
     <changefreq>daily</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/rentals</loc>
+    <loc>https://berksgolfcarts.com/rentals</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/services</loc>
+    <loc>https://berksgolfcarts.com/services</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/about</loc>
+    <loc>https://berksgolfcarts.com/about</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/contact</loc>
+    <loc>https://berksgolfcarts.com/contact</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/financing</loc>
+    <loc>https://berksgolfcarts.com/financing</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/policies</loc>
+    <loc>https://berksgolfcarts.com/policies</loc>
     <priority>0.5</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <!-- Brand Pages -->
   <url>
-    <loc>https://bucksgolfcarts.com/denago</loc>
+    <loc>https://berksgolfcarts.com/denago</loc>
     <priority>0.9</priority>
     <changefreq>weekly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/evolution</loc>
+    <loc>https://berksgolfcarts.com/evolution</loc>
     <priority>0.9</priority>
     <changefreq>weekly</changefreq>
   </url>
   
   <!-- Vehicle Detail Pages -->
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/denago-ev-city</loc>
+    <loc>https://berksgolfcarts.com/vehicles/denago-ev-city</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/DENAGONEVCITY_1751893047472_1753135231313.jpg</image:loc>
+      <image:loc>https://berksgolfcarts.com/attached_assets/DENAGONEVCITY_1751893047472_1753135231313.jpg</image:loc>
       <image:title>Denago EV City Golf Cart</image:title>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/denago-ev-nomad</loc>
+    <loc>https://berksgolfcarts.com/vehicles/denago-ev-nomad</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/DENAGONEVNOMAD_1751893047472_1753135231313.jpg</image:loc>
+      <image:loc>https://berksgolfcarts.com/attached_assets/DENAGONEVNOMAD_1751893047472_1753135231313.jpg</image:loc>
       <image:title>Denago EV Nomad Golf Cart</image:title>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/denago-ev-nomad-xl</loc>
+    <loc>https://berksgolfcarts.com/vehicles/denago-ev-nomad-xl</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/DENAGONEVNOMADXL_1751893047472_1753135231313.jpg</image:loc>
+      <image:loc>https://berksgolfcarts.com/attached_assets/DENAGONEVNOMADXL_1751893047472_1753135231313.jpg</image:loc>
       <image:title>Denago EV Nomad XL Golf Cart</image:title>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/denago-ev-rover-xl</loc>
+    <loc>https://berksgolfcarts.com/vehicles/denago-ev-rover-xl</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/DENAGONEVROVERXL_1751893047473_1753135231313.jpg</image:loc>
+      <image:loc>https://berksgolfcarts.com/attached_assets/DENAGONEVROVERXL_1751893047473_1753135231313.jpg</image:loc>
       <image:title>Denago EV Rover XL Golf Cart</image:title>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/denago-ev-rover-xl6</loc>
+    <loc>https://berksgolfcarts.com/vehicles/denago-ev-rover-xl6</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/DENAGONEVROVERXL6_1751893047473_1753135231313.jpg</image:loc>
+      <image:loc>https://berksgolfcarts.com/attached_assets/DENAGONEVROVERXL6_1751893047473_1753135231313.jpg</image:loc>
       <image:title>Denago EV Rover XL6 Golf Cart</image:title>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/denago-ev-rover-xxl</loc>
+    <loc>https://berksgolfcarts.com/vehicles/denago-ev-rover-xxl</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/DENAGONEVROVERXXL_1751893047473_1753135231313.jpg</image:loc>
+      <image:loc>https://berksgolfcarts.com/attached_assets/DENAGONEVROVERXXL_1751893047473_1753135231313.jpg</image:loc>
       <image:title>Denago EV Rover XXL Golf Cart</image:title>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-carrier-6-plus</loc>
+    <loc>https://berksgolfcarts.com/vehicles/evolution-carrier-6-plus</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIONCARRIER6PLUS_1751893115778_1753135231314.jpg</image:loc>
+      <image:loc>https://berksgolfcarts.com/attached_assets/EVOLUTIONCARRIER6PLUS_1751893115778_1753135231314.jpg</image:loc>
       <image:title>Evolution Carrier 6 Plus Golf Cart</image:title>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-carrier-8-plus</loc>
+    <loc>https://berksgolfcarts.com/vehicles/evolution-carrier-8-plus</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIONCARRIER8PLUS_1751893115779_1753135231314.jpg</image:loc>
+      <image:loc>https://berksgolfcarts.com/attached_assets/EVOLUTIONCARRIER8PLUS_1751893115779_1753135231314.jpg</image:loc>
       <image:title>Evolution Carrier 8 Plus Golf Cart</image:title>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-classic-2-plus</loc>
+    <loc>https://berksgolfcarts.com/vehicles/evolution-classic-2-plus</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIONCLASSIC2PLUS_1751893115779_1753135231314.jpg</image:loc>
+      <image:loc>https://berksgolfcarts.com/attached_assets/EVOLUTIONCLASSIC2PLUS_1751893115779_1753135231314.jpg</image:loc>
       <image:title>Evolution Classic 2 Plus Golf Cart</image:title>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-classic-2-pro</loc>
+    <loc>https://berksgolfcarts.com/vehicles/evolution-classic-2-pro</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIONCLASSIC2PRO_1751893115779_1753135231314.jpg</image:loc>
+      <image:loc>https://berksgolfcarts.com/attached_assets/EVOLUTIONCLASSIC2PRO_1751893115779_1753135231314.jpg</image:loc>
       <image:title>Evolution Classic 2 Pro Golf Cart</image:title>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-classic-4-plus</loc>
+    <loc>https://berksgolfcarts.com/vehicles/evolution-classic-4-plus</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIONCLASSIC4PLUS_1751893115779_1753135231314.jpg</image:loc>
+      <image:loc>https://berksgolfcarts.com/attached_assets/EVOLUTIONCLASSIC4PLUS_1751893115779_1753135231314.jpg</image:loc>
       <image:title>Evolution Classic 4 Plus Golf Cart</image:title>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-classic-4-pro</loc>
+    <loc>https://berksgolfcarts.com/vehicles/evolution-classic-4-pro</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIONCLASSIC4PRO_1751893115780_1753135231314.jpg</image:loc>
+      <image:loc>https://berksgolfcarts.com/attached_assets/EVOLUTIONCLASSIC4PRO_1751893115780_1753135231314.jpg</image:loc>
       <image:title>Evolution Classic 4 Pro Golf Cart</image:title>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-d5-maverick-2-2</loc>
+    <loc>https://berksgolfcarts.com/vehicles/evolution-d5-maverick-2-2</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIOND5MAVERICK2%2B2_1751893115780_1753135231312.jpg</image:loc>
+      <image:loc>https://berksgolfcarts.com/attached_assets/EVOLUTIOND5MAVERICK2%2B2_1751893115780_1753135231312.jpg</image:loc>
       <image:title>Evolution D5 Maverick 2+2 Golf Cart</image:title>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-d5-maverick-2-2-plus</loc>
+    <loc>https://berksgolfcarts.com/vehicles/evolution-d5-maverick-2-2-plus</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIOND5MAVERICK2%2B2PLUS_1751893115780_1753135231312.jpg</image:loc>
+      <image:loc>https://berksgolfcarts.com/attached_assets/EVOLUTIOND5MAVERICK2%2B2PLUS_1751893115780_1753135231312.jpg</image:loc>
       <image:title>Evolution D5 Maverick 2+2 Plus Golf Cart</image:title>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-d5-maverick-4</loc>
+    <loc>https://berksgolfcarts.com/vehicles/evolution-d5-maverick-4</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIOND5MAVERICK4_1751893115780_1753135231312.jpg</image:loc>
+      <image:loc>https://berksgolfcarts.com/attached_assets/EVOLUTIOND5MAVERICK4_1751893115780_1753135231312.jpg</image:loc>
       <image:title>Evolution D5 Maverick 4 Golf Cart</image:title>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-d5-maverick-4-2-plus</loc>
+    <loc>https://berksgolfcarts.com/vehicles/evolution-d5-maverick-4-2-plus</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIOND5MAVERICK4%2B2PLUS_1751893115780_1753135231312.jpg</image:loc>
+      <image:loc>https://berksgolfcarts.com/attached_assets/EVOLUTIOND5MAVERICK4%2B2PLUS_1751893115780_1753135231312.jpg</image:loc>
       <image:title>Evolution D5 Maverick 4+2 Plus Golf Cart</image:title>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-d5-maverick-4-plus</loc>
+    <loc>https://berksgolfcarts.com/vehicles/evolution-d5-maverick-4-plus</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIOND5MAVERICK4PLUS_1751893115781_1753135231312.jpg</image:loc>
+      <image:loc>https://berksgolfcarts.com/attached_assets/EVOLUTIOND5MAVERICK4PLUS_1751893115781_1753135231312.jpg</image:loc>
       <image:title>Evolution D5 Maverick 4 Plus Golf Cart</image:title>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-d5-maverick-6</loc>
+    <loc>https://berksgolfcarts.com/vehicles/evolution-d5-maverick-6</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIOND5MAVERICK6_1751893115781_1753135350621.jpg</image:loc>
+      <image:loc>https://berksgolfcarts.com/attached_assets/EVOLUTIOND5MAVERICK6_1751893115781_1753135350621.jpg</image:loc>
       <image:title>Evolution D5 Maverick 6 Golf Cart</image:title>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-d5-maverick-6-plus</loc>
+    <loc>https://berksgolfcarts.com/vehicles/evolution-d5-maverick-6-plus</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIOND5MAVERICK6PLUS_1751893115781_1753135350622.jpg</image:loc>
+      <image:loc>https://berksgolfcarts.com/attached_assets/EVOLUTIOND5MAVERICK6PLUS_1751893115781_1753135350622.jpg</image:loc>
       <image:title>Evolution D5 Maverick 6 Plus Golf Cart</image:title>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-d5-ranger-2-2</loc>
+    <loc>https://berksgolfcarts.com/vehicles/evolution-d5-ranger-2-2</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIOND5RANGER2%2B2_1751893115781_1753135350622.jpg</image:loc>
+      <image:loc>https://berksgolfcarts.com/attached_assets/EVOLUTIOND5RANGER2%2B2_1751893115781_1753135350622.jpg</image:loc>
       <image:title>Evolution D5 Ranger 2+2 Golf Cart</image:title>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-d5-ranger-2-2-plus</loc>
+    <loc>https://berksgolfcarts.com/vehicles/evolution-d5-ranger-2-2-plus</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIOND5RANGER2%2B2PLUS_1751893115782_1753135350622.jpg</image:loc>
+      <image:loc>https://berksgolfcarts.com/attached_assets/EVOLUTIOND5RANGER2%2B2PLUS_1751893115782_1753135350622.jpg</image:loc>
       <image:title>Evolution D5 Ranger 2+2 Plus Golf Cart</image:title>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-d5-ranger-4</loc>
+    <loc>https://berksgolfcarts.com/vehicles/evolution-d5-ranger-4</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIOND5RANGER4_1751893115782_1753135350622.jpg</image:loc>
+      <image:loc>https://berksgolfcarts.com/attached_assets/EVOLUTIOND5RANGER4_1751893115782_1753135350622.jpg</image:loc>
       <image:title>Evolution D5 Ranger 4 Golf Cart</image:title>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-d5-ranger-4-plus</loc>
+    <loc>https://berksgolfcarts.com/vehicles/evolution-d5-ranger-4-plus</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIOND5RANGER4PLUS_1751893115782_1753135350622.jpg</image:loc>
+      <image:loc>https://berksgolfcarts.com/attached_assets/EVOLUTIOND5RANGER4PLUS_1751893115782_1753135350622.jpg</image:loc>
       <image:title>Evolution D5 Ranger 4 Plus Golf Cart</image:title>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-d5-ranger-6</loc>
+    <loc>https://berksgolfcarts.com/vehicles/evolution-d5-ranger-6</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIOND5RANGER6_1751893159004_1753135350623.jpg</image:loc>
+      <image:loc>https://berksgolfcarts.com/attached_assets/EVOLUTIOND5RANGER6_1751893159004_1753135350623.jpg</image:loc>
       <image:title>Evolution D5 Ranger 6 Golf Cart</image:title>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-d5-ranger-6-plus</loc>
+    <loc>https://berksgolfcarts.com/vehicles/evolution-d5-ranger-6-plus</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIOND5RANGER6PLUS_1751893159004_1753135350619.jpg</image:loc>
+      <image:loc>https://berksgolfcarts.com/attached_assets/EVOLUTIOND5RANGER6PLUS_1751893159004_1753135350619.jpg</image:loc>
       <image:title>Evolution D5 Ranger 6 Plus Golf Cart</image:title>
     </image:image>
   </url>
   
-  <!-- Bucks County Boroughs -->
+  <!-- Berks County Boroughs -->
   <url>
-    <loc>https://bucksgolfcarts.com/location/bedminster</loc>
+    <loc>https://berksgolfcarts.com/location/bedminster</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/bristol</loc>
+    <loc>https://berksgolfcarts.com/location/bristol</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/chalfont</loc>
+    <loc>https://berksgolfcarts.com/location/chalfont</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/doylestown</loc>
+    <loc>https://berksgolfcarts.com/location/doylestown</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/dublin</loc>
+    <loc>https://berksgolfcarts.com/location/dublin</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/hulmeville</loc>
+    <loc>https://berksgolfcarts.com/location/hulmeville</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/ivyland</loc>
+    <loc>https://berksgolfcarts.com/location/ivyland</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/langhorne</loc>
+    <loc>https://berksgolfcarts.com/location/langhorne</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/langhorne-manor</loc>
+    <loc>https://berksgolfcarts.com/location/langhorne-manor</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/morrisville</loc>
+    <loc>https://berksgolfcarts.com/location/morrisville</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/new-britain</loc>
+    <loc>https://berksgolfcarts.com/location/new-britain</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/new-hope</loc>
+    <loc>https://berksgolfcarts.com/location/new-hope</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/newtown</loc>
+    <loc>https://berksgolfcarts.com/location/newtown</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/penndel</loc>
+    <loc>https://berksgolfcarts.com/location/penndel</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/perkasie</loc>
+    <loc>https://berksgolfcarts.com/location/perkasie</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/quakertown</loc>
+    <loc>https://berksgolfcarts.com/location/quakertown</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/richlandtown</loc>
+    <loc>https://berksgolfcarts.com/location/richlandtown</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/riegelsville</loc>
+    <loc>https://berksgolfcarts.com/location/riegelsville</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/sellersville</loc>
+    <loc>https://berksgolfcarts.com/location/sellersville</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/silverdale</loc>
+    <loc>https://berksgolfcarts.com/location/silverdale</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/telford</loc>
+    <loc>https://berksgolfcarts.com/location/telford</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/trumbauersville</loc>
+    <loc>https://berksgolfcarts.com/location/trumbauersville</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/tullytown</loc>
+    <loc>https://berksgolfcarts.com/location/tullytown</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/warminster</loc>
+    <loc>https://berksgolfcarts.com/location/warminster</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/yardley</loc>
+    <loc>https://berksgolfcarts.com/location/yardley</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
-  <!-- Bucks County Townships -->
+  <!-- Berks County Townships -->
   <url>
-    <loc>https://bucksgolfcarts.com/location/bensalem</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/bristol-township</loc>
+    <loc>https://berksgolfcarts.com/location/bensalem</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/buckingham</loc>
+    <loc>https://berksgolfcarts.com/location/bristol-township</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/doylestown-township</loc>
+    <loc>https://berksgolfcarts.com/location/buckingham</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/durham</loc>
+    <loc>https://berksgolfcarts.com/location/doylestown-township</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/east-rockhill</loc>
+    <loc>https://berksgolfcarts.com/location/durham</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/falls</loc>
+    <loc>https://berksgolfcarts.com/location/east-rockhill</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/haycock</loc>
+    <loc>https://berksgolfcarts.com/location/falls</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/hilltown</loc>
+    <loc>https://berksgolfcarts.com/location/haycock</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/lower-makefield</loc>
+    <loc>https://berksgolfcarts.com/location/hilltown</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/lower-southampton</loc>
+    <loc>https://berksgolfcarts.com/location/lower-makefield</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/middletown</loc>
+    <loc>https://berksgolfcarts.com/location/lower-southampton</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/milford</loc>
+    <loc>https://berksgolfcarts.com/location/middletown</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/new-britain-township</loc>
+    <loc>https://berksgolfcarts.com/location/milford</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/newtown-township</loc>
+    <loc>https://berksgolfcarts.com/location/new-britain-township</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/nockamixon</loc>
+    <loc>https://berksgolfcarts.com/location/newtown-township</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/northampton</loc>
+    <loc>https://berksgolfcarts.com/location/nockamixon</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/plumstead</loc>
+    <loc>https://berksgolfcarts.com/location/northampton</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/richland</loc>
+    <loc>https://berksgolfcarts.com/location/plumstead</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/solebury</loc>
+    <loc>https://berksgolfcarts.com/location/richland</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/springfield</loc>
+    <loc>https://berksgolfcarts.com/location/solebury</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/tinicum</loc>
+    <loc>https://berksgolfcarts.com/location/springfield</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/upper-makefield</loc>
+    <loc>https://berksgolfcarts.com/location/tinicum</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/upper-southampton</loc>
+    <loc>https://berksgolfcarts.com/location/upper-makefield</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/warminster-township</loc>
+    <loc>https://berksgolfcarts.com/location/upper-southampton</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/warrington</loc>
+    <loc>https://berksgolfcarts.com/location/warminster-township</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/warwick</loc>
+    <loc>https://berksgolfcarts.com/location/warrington</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/west-rockhill</loc>
+    <loc>https://berksgolfcarts.com/location/warwick</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/wrightstown</loc>
+    <loc>https://berksgolfcarts.com/location/west-rockhill</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/yardley-township</loc>
+    <loc>https://berksgolfcarts.com/location/wrightstown</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  
+  <url>
+    <loc>https://berksgolfcarts.com/location/yardley-township</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>

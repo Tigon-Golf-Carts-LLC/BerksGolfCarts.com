@@ -2,15 +2,14 @@ import { Link } from "wouter";
 
 export default function Footer() {
   const towns = [
-    "Warrington Township", "Newtown Township", "Northampton Township", "Lower Makefield Township",
-    "Upper Makefield Township", "Middletown Township", "Yardley Borough", "Newtown Borough",
-    "Doylestown Township", "Doylestown Borough", "Warwick Township", "Warminster Township",
-    "Upper Southampton Township", "Lower Southampton Township", "Bristol Township", "Bristol Borough",
-    "Bensalem Township", "Falls Township", "Tullytown Borough", "Levittown",
-    "Langhorne Borough", "Langhorne Manor Borough", "Pennsbury Manor", "Morrisville Borough",
-    "Buckingham Township", "New Hope Borough", "Solebury Township", "Wrightstown Township",
-    "Hilltown Township", "Dublin Borough", "Perkasie Borough", "Quakertown Borough",
-    "Richland Township", "Silverdale Borough", "Telford Borough", "West Rockhill Township"
+    "Reading City", "Boyertown Borough", "Kutztown Borough", "Fleetwood Borough",
+    "Hamburg Borough", "Wyomissing Borough", "Shillington Borough", "West Reading Borough",
+    "Sinking Spring Borough", "Wernersville Borough", "Womelsdorf Borough", "Mohnton Borough",
+    "Muhlenberg Township", "Exeter Township", "Spring Township", "Cumru Township",
+    "Amity Township", "Bern Township", "Lower Heidelberg Township", "Upper Bern Township",
+    "Oley Township", "Douglass Township", "Colebrookdale Township", "Hereford Township",
+    "Albany Township", "Brecknock Township", "Caernarvon Township", "District Township",
+    "Earl Township", "Greenwich Township", "Longswamp Township", "Maiden Creek Township"
   ];
 
   return (
@@ -61,7 +60,7 @@ export default function Footer() {
             <div className="space-y-2">
               <p className="text-gray-900 font-semibold text-sm">5585 Allentown Pike</p>
               <p className="text-gray-600 text-sm">Reading, PA 19605</p>
-              <p className="text-gray-900 font-semibold text-sm">Phone: 484-944-6444</p>
+              <p className="text-gray-900 font-semibold text-sm">Phone: 1-844-844-6638</p>
               <p className="text-gray-600 text-sm">Email: info@berksgolfcarts.com</p>
               <div className="text-gray-600 text-sm">
                 <p>Mon-Fri: 9AM-5PM</p>
@@ -136,7 +135,7 @@ export default function Footer() {
               <div className="space-y-2">
                 <p className="text-gray-900 font-semibold text-sm">5585 Allentown Pike</p>
                 <p className="text-gray-600 text-sm">Reading, PA 19605</p>
-                <p className="text-gray-900 font-semibold text-sm">Phone: 484-944-6444</p>
+                <p className="text-gray-900 font-semibold text-sm">Phone: 1-844-844-6638</p>
                 <p className="text-gray-600 text-sm">Email: info@berksgolfcarts.com</p>
                 <div className="text-gray-600 text-sm">
                   <p>Mon-Fri: 9AM-5PM</p>

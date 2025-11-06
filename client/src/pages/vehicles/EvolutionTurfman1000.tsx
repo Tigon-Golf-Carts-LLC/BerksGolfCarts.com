@@ -32,7 +32,7 @@ export default function EvolutionTurfman1000() {
         </nav>
 
         {/* Vehicle Hero Section */}
-        <section className="relative py-12 px-4 bg-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(255, 255, 255, 0.9)), url('/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OO82J1mtQEyokt1GsD08YQ_vk-WDImPSSq1axdn5SN7Mw_1753301595303.png')"}}>
+        <section className="relative py-12 px-4 bg-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(255, 255, 255, 0.9)), url('https://berksgolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OO82J1mtQEyokt1GsD08YQ_vk-WDImPSSq1axdn5SN7Mw_1753301595303.png')"}}>
           <div className="max-w-7xl mx-auto">
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               <div className="order-2 lg:order-1">
@@ -97,7 +97,7 @@ export default function EvolutionTurfman1000() {
         </section>
 
         {/* Premium Features */}
-        <section className="relative py-16 px-4 bg-gray-50 bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(249, 250, 251, 0.9)), url('/attached_assets/Ocean County Golf Carts New Jersey 3_1753197335727.jpeg')"}}>
+        <section className="relative py-16 px-4 bg-gray-50 bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(249, 250, 251, 0.9)), url('https://berksgolfcarts.com/attached_assets/Berks County Golf Carts New Jersey 3_1753197335727.jpeg')"}}>
           <div className="max-w-7xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-4xl font-bold mb-4 text-theme-primary">Commercial Features</h2>
@@ -241,7 +241,7 @@ export default function EvolutionTurfman1000() {
               Ready to Experience the EVOLUTION® TURFMAN 1000?
             </h2>
             <p className="text-xl mb-8">
-              Contact Bucks County Golf Carts today for commercial pricing, availability, and to schedule a demonstration.
+              Contact Berks County Golf Carts today for commercial pricing, availability, and to schedule a demonstration.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
@@ -249,9 +249,9 @@ export default function EvolutionTurfman1000() {
                   Get Commercial Quote
                 </Button>
               </Link>
-              <a href="tel:484-944-6444">
+              <a href="tel:1-844-844-6638">
                 <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100 hover:text-theme-primary">
-                  Call 484-944-6444
+                  Call 1-844-844-6638
                 </Button>
               </a>
             </div>
@@ -268,7 +268,7 @@ export default function EvolutionTurfman1000() {
                   <CardTitle>Commercial Sales</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-2xl font-bold text-theme-primary mb-2">484-944-6444</p>
+                  <p className="text-2xl font-bold text-theme-primary mb-2">1-844-844-6638</p>
                   <p className="text-gray-600">Speak with our commercial specialists</p>
                 </CardContent>
               </Card>

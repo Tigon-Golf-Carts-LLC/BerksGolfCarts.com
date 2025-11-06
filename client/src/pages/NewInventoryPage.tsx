@@ -45,9 +45,9 @@ export default function NewInventoryPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Cart Inventory - New & Used | Ocean County Golf Carts"
-        description="Browse our extensive inventory of new and used golf carts from top brands like DENAGO and EVOLUTION. Find the perfect electric vehicle for your needs in Ocean County, NJ."
-        keywords="golf cart inventory, new golf carts, used golf carts, DENAGO, EVOLUTION, Ocean County golf carts"
+        title="Golf Cart Inventory - New & Used | Berks County Golf Carts"
+        description="Browse our extensive inventory of new and used golf carts from top brands like DENAGO and EVOLUTION. Find the perfect electric vehicle for your needs in Berks County, NJ."
+        keywords="golf cart inventory, new golf carts, used golf carts, DENAGO, EVOLUTION, Berks County golf carts"
       />
       
       <div className="min-h-screen bg-gray-50">
@@ -242,9 +242,9 @@ export default function NewInventoryPage() {
                   Contact Our Team
                 </Button>
               </Link>
-              <a href="tel:484-944-6444">
+              <a href="tel:1-844-844-6638">
                 <Button size="lg" variant="outline" className="text-white border-white hover:bg-white hover:text-blue-600">
-                  Call 484-944-6444
+                  Call 1-844-844-6638
                 </Button>
               </a>
             </div>
@@ -261,7 +261,7 @@ export default function NewInventoryPage() {
                   <CardTitle>Call Today</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-2xl font-bold text-blue-600 mb-2">484-944-6444</p>
+                  <p className="text-2xl font-bold text-blue-600 mb-2">1-844-844-6638</p>
                   <p className="text-gray-600">Speak with our golf cart specialists</p>
                 </CardContent>
               </Card>
@@ -283,11 +283,11 @@ export default function NewInventoryPage() {
               <Card className="text-center">
                 <CardHeader>
                   <MapPin className="w-12 h-12 text-purple-500 mx-auto mb-4" />
-                  <CardTitle>Bucks County Service</CardTitle>
+                  <CardTitle>Berks County Service</CardTitle>
                 </CardHeader>
                 <CardContent>
                   <p className="text-gray-600">
-                    Delivery and pickup available throughout Bucks County and surrounding areas.
+                    Delivery and pickup available throughout Berks County and surrounding areas.
                   </p>
                 </CardContent>
               </Card>

@@ -190,7 +190,7 @@ export default function MunicipalityRentalPage({
         </div>
         <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
           <Phone className="w-4 h-4 mr-2" />
-          Call 484-944-6444
+          Call 1-844-844-6638
         </Button>
       </CardContent>
     </Card>
@@ -216,10 +216,10 @@ export default function MunicipalityRentalPage({
               Street legal, fully insured, and ready for adventure.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:484-944-6444">
+              <a href="tel:1-844-844-6638">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white shadow-lg">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call Now: 484-944-6444
+                  Call Now: 1-844-844-6638
                 </Button>
               </a>
               <Link href="/contact">
@@ -409,10 +409,10 @@ export default function MunicipalityRentalPage({
                 <div className="space-y-4">
                   <div className="text-center">
                     <p className="text-gray-600 mb-4">Call us now for instant quotes and availability</p>
-                    <a href="tel:484-944-6444">
+                    <a href="tel:1-844-844-6638">
                       <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white w-full">
                         <Phone className="w-5 h-5 mr-2" />
-                        Call 484-944-6444
+                        Call 1-844-844-6638
                       </Button>
                     </a>
                   </div>
@@ -440,10 +440,10 @@ export default function MunicipalityRentalPage({
               Join hundreds of satisfied customers who trust Berks County Golf Carts for their rental needs in {fullLocationName}.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:484-944-6444">
+              <a href="tel:1-844-844-6638">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call 484-944-6444
+                  Call 1-844-844-6638
                 </Button>
               </a>
               <Link href="/contact">

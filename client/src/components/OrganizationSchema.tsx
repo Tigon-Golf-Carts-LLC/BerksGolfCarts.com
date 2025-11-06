@@ -12,16 +12,16 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
       "name": "Berks County Golf Carts",
       "description": "Premier golf cart dealership in Berks County, Pennsylvania specializing in electric golf carts, sales, service, rentals, and financing.",
       "url": "https://berksgolfcarts.com",
-      "logo": "https://berksgolfcarts.com/assets/Berks County Golf Carts (3)_1753284044185.png",
-      "image": "https://berksgolfcarts.com/assets/Berks County Golf Carts (3)_1753284044185.png",
-      "telephone": "(215) 555-0123",
+      "logo": "https://berksgolfcarts.com/attached_assets/berks county golf carts (3)_1753301074190.png",
+      "image": "https://berksgolfcarts.com/attached_assets/berks county golf carts (3)_1753301074190.png",
+      "telephone": "1-844-844-6638",
       "email": "info@berksgolfcarts.com",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "123 Golf Cart Lane",
+        "streetAddress": "5585 Allentown Pike",
         "addressLocality": "Reading",
         "addressRegion": "PA",
-        "postalCode": "19601",
+        "postalCode": "19605",
         "addressCountry": "US"
       },
       "geo": {
@@ -121,7 +121,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
         "@type": "Organization",
         "contactPoint": {
           "@type": "ContactPoint",
-          "telephone": "(215) 555-0123",
+          "telephone": "1-844-844-6638",
           "contactType": "customer service",
           "availableLanguage": "English"
         }
@@ -132,7 +132,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
         "@type": "Organization",
         "provider": {
           "@type": "Organization",
-          "name": "Bucks County Golf Carts"
+          "name": "Berks County Golf Carts"
         }
       } as any;
     }

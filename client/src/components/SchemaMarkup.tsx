@@ -15,22 +15,24 @@ export default function SchemaMarkup({ schema }: SchemaMarkupProps) {
 export const generateOrganizationSchema = () => ({
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "Bucks County Golf Carts",
+  "name": "Berks County Golf Carts",
   "alternateName": "BCGC",
-  "description": "Premier golf cart dealer in Bucks County, Pennsylvania specializing in DENAGO and EVOLUTION electric vehicles with sales, service, and rentals.",
-  "url": "https://bucksgolfcarts.com",
-  "logo": "https://bucksgolfcarts.com/attached_assets/Ocean County Golf Carts New Jersey 3_1753197335727.jpeg",
+  "description": "Premier golf cart dealer in Berks County, Pennsylvania specializing in DENAGO and EVOLUTION electric vehicles with sales, service, and rentals.",
+  "url": "https://berksgolfcarts.com",
+  "logo": "https://berksgolfcarts.com/attached_assets/berks county golf carts (3)_1753301074190.png",
   "image": [
-    "https://bucksgolfcarts.com/attached_assets/Ocean County Golf Carts New Jersey 3_1753197335727.jpeg",
-    "https://bucksgolfcarts.com/attached_assets/OCEAN COUNTY GOLF CARTS_1753196019170.jpeg"
+    "https://berksgolfcarts.com/attached_assets/berks county golf carts (3)_1753301074190.png",
+    "https://berksgolfcarts.com/attached_assets/berks county golf carts (1)_1753301074190.png"
   ],
-  "telephone": "484-944-6444",
-  "email": "sales@tigongolfcarts.com",
+  "telephone": "1-844-844-6638",
+  "email": "info@berksgolfcarts.com",
   "address": {
     "@type": "PostalAddress",
+    "streetAddress": "5585 Allentown Pike",
+    "addressLocality": "Reading",
     "addressRegion": "PA",
-    "addressCountry": "US",
-    "addressLocality": "Bucks County"
+    "postalCode": "19605",
+    "addressCountry": "US"
   },
   "areaServed": {
     "@type": "State",
@@ -40,8 +42,8 @@ export const generateOrganizationSchema = () => ({
     "@type": "GeoCircle",
     "geoMidpoint": {
       "@type": "GeoCoordinates",
-      "latitude": 40.3059,
-      "longitude": -75.3168
+      "latitude": 40.3356,
+      "longitude": -75.9269
     },
     "geoRadius": "50000"
   },
@@ -50,8 +52,8 @@ export const generateOrganizationSchema = () => ({
   "slogan": "Professional golf cart services delivered to your town",
   "brand": ["DENAGO", "EVOLUTION"],
   "sameAs": [
-    "https://www.facebook.com/bucksgolfcarts",
-    "https://www.instagram.com/bucksgolfcarts"
+    "https://www.facebook.com/berksgolfcarts",
+    "https://www.instagram.com/berksgolfcarts"
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -85,12 +87,12 @@ export const generateOrganizationSchema = () => ({
 export const generateLocalBusinessSchema = () => ({
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": "https://oceancountygolfcarts.com/#localbusiness",
-  "name": "Ocean County Golf Carts",
-  "description": "Premier golf cart dealer serving all 33 Ocean County municipalities with electric vehicle sales, service, and rentals.",
-  "url": "https://oceancountygolfcarts.com",
-  "telephone": "484-944-6444",
-  "email": "sales@tigongolfcarts.com",
+  "@id": "https://berksgolfcarts.com/#localbusiness",
+  "name": "Berks County Golf Carts",
+  "description": "Premier golf cart dealer serving all 72 Berks County municipalities with electric vehicle sales, service, and rentals.",
+  "url": "https://berksgolfcarts.com",
+  "telephone": "1-844-844-6638",
+  "email": "info@berksgolfcarts.com",
   "priceRange": "$$$",
   "currenciesAccepted": "USD",
   "paymentAccepted": "Cash, Credit Card, Financing",
@@ -100,24 +102,26 @@ export const generateLocalBusinessSchema = () => ({
   ],
   "address": {
     "@type": "PostalAddress",
-    "addressRegion": "NJ",
-    "addressCountry": "US",
-    "addressLocality": "Ocean County"
+    "streetAddress": "5585 Allentown Pike",
+    "addressLocality": "Reading",
+    "addressRegion": "PA",
+    "postalCode": "19605",
+    "addressCountry": "US"
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": 39.8238,
-    "longitude": -74.5889
+    "latitude": 40.3356,
+    "longitude": -75.9269
   },
   "areaServed": [
-    "Toms River Township", "Lakewood Township", "Brick Township", "Jackson Township",
-    "Point Pleasant", "Seaside Heights", "Beach Haven", "Long Beach Township",
-    "Stafford Township", "Barnegat Township", "Manchester Township", "Berkeley Township",
-    "Dover Township", "Eagleswood Township", "Little Egg Harbor Township", "Ocean Township",
-    "Plumsted Township", "Barnegat Light", "Bay Head", "Beachwood", "Harvey Cedars",
-    "Island Heights", "Lavallette", "Mantoloking", "Ocean Gate", "Pine Beach",
-    "Point Pleasant Beach", "Seaside Park", "Ship Bottom", "South Toms River",
-    "Surf City", "Tuckerton", "Lacey Township", "New Hanover Township"
+    "Reading City", "Boyertown Borough", "Kutztown Borough", "Fleetwood Borough",
+    "Hamburg Borough", "Wyomissing Borough", "Shillington Borough", "West Reading Borough",
+    "Sinking Spring Borough", "Wernersville Borough", "Womelsdorf Borough", "Mohnton Borough",
+    "Muhlenberg Township", "Exeter Township", "Spring Township", "Cumru Township",
+    "Amity Township", "Bern Township", "Lower Heidelberg Township", "Upper Bern Township",
+    "Oley Township", "Douglass Township", "Colebrookdale Township", "Hereford Township",
+    "Albany Township", "Brecknock Township", "Caernarvon Township", "District Township",
+    "Earl Township", "Greenwich Township", "Longswamp Township", "Maiden Creek Township"
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -146,21 +150,21 @@ export const generateLocalBusinessSchema = () => ({
 export const generateWebsiteSchema = () => ({
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "@id": "https://oceancountygolfcarts.com/#website",
-  "name": "Ocean County Golf Carts",
-  "description": "Official website for Ocean County Golf Carts - New Jersey's premier electric golf cart dealer",
-  "url": "https://oceancountygolfcarts.com",
+  "@id": "https://berksgolfcarts.com/#website",
+  "name": "Berks County Golf Carts",
+  "description": "Official website for Berks County Golf Carts - Pennsylvania's premier electric golf cart dealer",
+  "url": "https://berksgolfcarts.com",
   "potentialAction": {
     "@type": "SearchAction",
     "target": {
       "@type": "EntryPoint",
-      "urlTemplate": "https://oceancountygolfcarts.com/inventory?search={search_term_string}"
+      "urlTemplate": "https://berksgolfcarts.com/inventory?search={search_term_string}"
     },
     "query-input": "required name=search_term_string"
   },
   "publisher": {
     "@type": "Organization",
-    "name": "Ocean County Golf Carts"
+    "name": "Berks County Golf Carts"
   }
 });
 
@@ -178,7 +182,7 @@ export const generateBreadcrumbSchema = (items: Array<{name: string, url: string
 export const generateProductSchema = (vehicle: any) => ({
   "@context": "https://schema.org",
   "@type": "Product",
-  "@id": `https://oceancountygolfcarts.com/vehicles/${vehicle.id}#product`,
+  "@id": `https://berksgolfcarts.com/vehicles/${vehicle.id}#product`,
   "name": vehicle.name,
   "description": vehicle.description,
   "brand": {
@@ -186,7 +190,7 @@ export const generateProductSchema = (vehicle: any) => ({
     "name": vehicle.brand
   },
   "category": vehicle.category,
-  "image": vehicle.images?.map((img: string) => `https://oceancountygolfcarts.com${img}`) || [],
+  "image": vehicle.images?.map((img: string) => `https://berksgolfcarts.com${img}`) || [],
   "offers": {
     "@type": "Offer",
     "price": vehicle.price,
@@ -194,9 +198,9 @@ export const generateProductSchema = (vehicle: any) => ({
     "availability": vehicle.inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
     "seller": {
       "@type": "Organization",
-      "name": "Ocean County Golf Carts"
+      "name": "Berks County Golf Carts"
     },
-    "url": `https://oceancountygolfcarts.com/vehicles/${vehicle.id}`
+    "url": `https://berksgolfcarts.com/vehicles/${vehicle.id}`
   },
   "additionalProperty": [
     {
@@ -230,14 +234,14 @@ export const generateServiceSchema = () => ({
   "@context": "https://schema.org",
   "@type": "Service",
   "name": "Golf Cart Services",
-  "description": "Comprehensive golf cart sales, service, repair, and rental services in Ocean County, New Jersey",
+  "description": "Comprehensive golf cart sales, service, repair, and rental services in Berks County, Pennsylvania",
   "provider": {
     "@type": "LocalBusiness",
-    "name": "Ocean County Golf Carts"
+    "name": "Berks County Golf Carts"
   },
   "areaServed": {
     "@type": "State",
-    "name": "New Jersey"
+    "name": "Pennsylvania"
   },
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -290,35 +294,35 @@ export const generateOfferCatalogSchema = (vehicles: any[]) => ({
       "@type": "Product",
       "name": vehicle.name,
       "brand": vehicle.brand,
-      "image": vehicle.images?.[0] ? `https://oceancountygolfcarts.com${vehicle.images[0]}` : undefined
+      "image": vehicle.images?.[0] ? `https://berksgolfcarts.com${vehicle.images[0]}` : undefined
     },
     "price": vehicle.price,
     "priceCurrency": "USD",
     "availability": vehicle.inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
-    "url": `https://oceancountygolfcarts.com/vehicles/${vehicle.id}`
+    "url": `https://berksgolfcarts.com/vehicles/${vehicle.id}`
   }))
 });
 
 export const generateContactPageSchema = () => ({
   "@context": "https://schema.org",
   "@type": "ContactPage",
-  "name": "Contact Ocean County Golf Carts",
-  "description": "Get in touch with Ocean County Golf Carts for sales, service, rentals, and support",
-  "url": "https://oceancountygolfcarts.com/contact",
+  "name": "Contact Berks County Golf Carts",
+  "description": "Get in touch with Berks County Golf Carts for sales, service, rentals, and support",
+  "url": "https://berksgolfcarts.com/contact",
   "mainEntity": {
     "@type": "Organization",
-    "name": "Ocean County Golf Carts",
+    "name": "Berks County Golf Carts",
     "contactPoint": [
       {
         "@type": "ContactPoint",
-        "telephone": "484-944-6444",
+        "telephone": "1-844-844-6638",
         "contactType": "customer service",
         "areaServed": "US",
         "availableLanguage": "English"
       },
       {
         "@type": "ContactPoint",
-        "email": "sales@tigongolfcarts.com",
+        "email": "info@berksgolfcarts.com",
         "contactType": "sales",
         "areaServed": "US"
       }
@@ -330,17 +334,17 @@ export const generateTownPageSchema = (townName: string) => ({
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": `Golf Carts in ${townName}`,
-  "description": `Professional golf cart sales, service, and rentals delivered to ${townName}, Bucks County, Pennsylvania`,
-  "url": `https://bucksgolfcarts.com/${townName.toLowerCase().replace(/\s+/g, '-')}-golf-carts`,
+  "description": `Professional golf cart sales, service, and rentals delivered to ${townName}, Berks County, Pennsylvania`,
+  "url": `https://berksgolfcarts.com/${townName.toLowerCase().replace(/\s+/g, '-')}-golf-carts`,
   "mainEntity": {
     "@type": "LocalBusiness",
-    "name": "Bucks County Golf Carts",
+    "name": "Berks County Golf Carts",
     "areaServed": {
       "@type": "City",
       "name": townName,
       "containedInPlace": {
         "@type": "AdministrativeArea",
-        "name": "Bucks County",
+        "name": "Berks County",
         "containedInPlace": {
           "@type": "State",
           "name": "Pennsylvania"
@@ -355,13 +359,13 @@ export const generateTownPageSchema = (townName: string) => ({
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://bucksgolfcarts.com"
+        "item": "https://berksgolfcarts.com"
       },
       {
         "@type": "ListItem", 
         "position": 2,
         "name": `${townName} Golf Carts`,
-        "item": `https://bucksgolfcarts.com/${townName.toLowerCase().replace(/\s+/g, '-')}-golf-carts`
+        "item": `https://berksgolfcarts.com/${townName.toLowerCase().replace(/\s+/g, '-')}-golf-carts`
       }
     ]
   }

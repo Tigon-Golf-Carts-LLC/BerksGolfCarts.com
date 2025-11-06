@@ -30,7 +30,7 @@ export default function Navigation() {
           <div className="flex items-center space-x-3">
             <div className="rounded-lg">
               <img 
-                src="/attached_assets/berks county golf carts (1)_1753301074190.png" 
+                src="https://berksgolfcarts.com/attached_assets/berks county golf carts (1)_1753301074190.png" 
                 alt="Berks County Golf Carts Logo" 
                 className="h-20 w-20"
               />
@@ -63,7 +63,7 @@ export default function Navigation() {
             
             <div className="flex items-center space-x-4">
               <Button className="bg-theme-orange hover:bg-orange-600 text-white px-4 py-2 text-sm font-medium">
-                Call Now 484-944-6444
+                Call Now 1-844-844-6638
               </Button>
             </div>
           </div>
@@ -95,7 +95,7 @@ export default function Navigation() {
                   ))}
                   <div className="border-t pt-4 mt-4">
                     <Button className="bg-theme-orange hover:bg-orange-600 text-white w-full">
-                      Call Now 484-944-6444
+                      Call Now 1-844-844-6638
                     </Button>
                   </div>
                 </div>

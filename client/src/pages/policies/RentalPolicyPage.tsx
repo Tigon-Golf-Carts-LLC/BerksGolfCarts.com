@@ -140,7 +140,7 @@ export default function RentalPolicyPage() {
               <h3 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Accidents</h3>
               <ul className="list-disc pl-6 mb-6">
                 <li>Contact 911 if anyone is injured</li>
-                <li>Call Berks County Golf Carts immediately: 484-944-6444</li>
+                <li>Call Berks County Golf Carts immediately: 1-844-844-6638</li>
                 <li>Do not admit fault or make statements about the incident</li>
                 <li>Take photos of damage and scene if safe to do so</li>
                 <li>Obtain contact information from other parties involved</li>
@@ -149,7 +149,7 @@ export default function RentalPolicyPage() {
 
               <h3 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Breakdowns</h3>
               <ul className="list-disc pl-6 mb-6">
-                <li>Contact our 24/7 support line: 484-944-6444</li>
+                <li>Contact our 24/7 support line: 1-844-844-6638</li>
                 <li>Provide location and description of problem</li>
                 <li>Do not attempt repairs yourself</li>
                 <li>Replacement golf cart provided when possible</li>
@@ -161,7 +161,7 @@ export default function RentalPolicyPage() {
                 <p className="mb-2"><strong>Rental Department</strong></p>
                 <p className="mb-2">Berks County Golf Carts</p>
                 <p className="mb-2">Email: info@berksgolfcarts.com</p>
-                <p className="mb-2">Phone: 484-944-6444 (24/7 Support)</p>
+                <p className="mb-2">Phone: 1-844-844-6638 (24/7 Support)</p>
                 <p className="mb-2">TIGON Golf Carts Hatfield: 2333 Bethlehem Pike, Hatfield, PA 19440 | (215) 595-8736</p>
                 <p className="mb-2">TIGON Golf Carts Poconos: 1712 Pennsylvania 940, Pocono Pines, PA 18350 | (570) 643-0152</p>
                 <p>Website: berksgolfcarts.com</p>

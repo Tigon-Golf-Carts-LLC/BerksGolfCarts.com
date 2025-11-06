@@ -56,7 +56,7 @@ export default function BerksCountyMunicipalityPage({ municipality }: BerksCount
   const canonicalUrl = `https://berksgolfcarts.com${municipality.url}`;
 
   const businessHours = "Mon-Fri: 8:00 AM - 6:00 PM, Sat: 9:00 AM - 4:00 PM, Sun: Closed";
-  const businessPhone = "(267) 645-6271";
+  const businessPhone = "1-844-844-6638";
   const businessEmail = "info@berksgolfcarts.com";
 
   return (
@@ -87,7 +87,7 @@ export default function BerksCountyMunicipalityPage({ municipality }: BerksCount
 
         {/* Hero Section */}
         <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" 
-                 style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/a-photograph-of-a-modern-golf-cart-deale_c_kG6NR-SA6qC8Vzl1iBww_ILJUjQXFQCGLKMSveOjbrA_1753283141121.png')"}}>
+                 style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('https://berksgolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_c_kG6NR-SA6qC8Vzl1iBww_ILJUjQXFQCGLKMSveOjbrA_1753283141121.png')"}}>
           <div className="max-w-7xl mx-auto text-center">
             <Badge className="bg-theme-orange text-white px-4 py-2 text-sm font-semibold mb-4">
               SERVING {fullName.toUpperCase()}
